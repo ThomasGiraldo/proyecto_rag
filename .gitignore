@@ -1,10 +1,9 @@
+# Repositorio del grupo 2 (Funciones).
+# A diferencia del repositorio del curso, AQUI SI se suben los registros,
+# las respuestas, los veredictos y los informes: la entrega los pide (R5).
 __pycache__/
 *.pyc
 .DS_Store
 .env
-registros/
-respuestas*.json
-!Recursos/ejemplo_respuestas.json
-informe*.json
+# se reconstruye con: python semana2/taller/indexar.py
 indice.json
-veredictos*.json

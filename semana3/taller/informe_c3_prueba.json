@@ -1,0 +1,297 @@
+[
+ {
+  "id": "R1/ejercicio_1",
+  "estilo_pedido": "dn",
+  "segundos": 19.0,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "R1/ejercicio_2",
+  "estilo_pedido": "dn",
+  "segundos": 21.8,
+  "resultado": "rechazada",
+  "detalle": "Illegal application of proof command in \"prove\" mode\nAt command \"have\" (línea 47)"
+ },
+ {
+  "id": "R1/ejercicio_3",
+  "estilo_pedido": "dn",
+  "segundos": 20.7,
+  "resultado": "rechazada",
+  "detalle": "Undefined fact: \"p\" (línea 59)\nAt command \"using\" (línea 59)"
+ },
+ {
+  "id": "R1/ejercicio_4",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_5",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_6",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_7",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_8",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_9",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_10",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_11",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_12",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_13",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_14",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_15",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_16",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_17",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_18",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_19",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_20",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_21",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_22",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_23",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_24",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_25",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_26",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_27",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_28",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_29",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_30",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_31",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_32",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_33",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_34",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_35",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_36",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_37",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_38",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_39",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_40",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_41",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_42",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_43",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_44",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_45",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_46",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_47",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_48",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_49",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_50",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_51",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_52",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_53",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_54",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_55",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_56",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_57",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "R1/ejercicio_58",
+  "estilo_pedido": "dn",
+  "resultado": "sin respuesta"
+ }
+]

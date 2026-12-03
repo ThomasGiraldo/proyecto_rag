@@ -6,6 +6,8 @@ CONFIG = {
     "modelo":      "gemma3:4b",   # o el nombre de otro modelo
     "temperatura": 0.2,           # baja = respuestas mas estables
     "max_tokens":  800,           # tope: un modelo pequeno a veces no para de escribir
+    "espera":      400,           # segundos esperando al modelo (antes 120: en un PC sin GPU
+                                  # la configuracion 3 se agotaba; cambio declarado en el informe)
 }
 
 URLS = {
@@ -26,5 +28,5 @@ def preguntar(mensajes, cfg=CONFIG):
                          "max_tokens": cfg.get("max_tokens", 800)}).encode("utf-8")
 
     req = urllib.request.Request(URLS[cfg["proveedor"]], data=cuerpo, headers=cabeceras)
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=cfg.get("espera", 120)) as r:
         return json.load(r)["choices"][0]["message"]["content"]

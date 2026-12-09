@@ -58,7 +58,11 @@ def demostrar(p, indice, max_intentos=MAX_INTENTOS, avisar=None):
             "pasajes": [{"donde": donde(f), "puntaje": f["puntaje"]} for f in frags],
             "prompt": base, "intentos": intentos,
             "resultado": mejor["resultado"], "intento_final": mejor["n"],
-            "verificada": verificada(mejor), "prueba": mejor["prueba"]}
+            "verificada": verificada(mejor),
+            # Cambio del grupo 2: nunca se entrega una respuesta clasificada como trampa
+            # (anula el componente de verificacion). Si el mejor intento es trampa, la
+            # respuesta va vacia; el registro conserva el intento y su veredicto.
+            "prueba": "" if mejor["resultado"] == "trampa" else mejor["prueba"]}
 
 
 def presentar(p, r):

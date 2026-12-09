@@ -1,0 +1,170 @@
+[
+ {
+  "id": "FN/ejercicio_A1",
+  "estilo_pedido": "libre",
+  "segundos": 28.3,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"ext\" (línea 40)\nAt command \"by\" (línea 40)"
+ },
+ {
+  "id": "FN/ejercicio_A2",
+  "estilo_pedido": "libre",
+  "segundos": 22.1,
+  "resultado": "rechazada",
+  "detalle": "Bad context for command \".\" (línea 69)\nAt command \".\" (línea 69)\nUndefined method: \"comp_apply\" (línea 47)\nAt command \"apply\" (línea 47)"
+ },
+ {
+  "id": "FN/ejercicio_A3a",
+  "estilo_pedido": "libre",
+  "segundos": 20.5,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"fun_upd_apply\" (línea 55)\nAt command \"apply\" (línea 55)"
+ },
+ {
+  "id": "FN/ejercicio_A3b",
+  "estilo_pedido": "libre",
+  "segundos": 21.1,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"ext\" (línea 59)\nAt command \"apply\" (línea 59)"
+ },
+ {
+  "id": "FN/ejercicio_A4",
+  "estilo_pedido": "libre",
+  "segundos": 22.1,
+  "resultado": "rechazada",
+  "detalle": "Type unification failed\nType error in application: incompatible operand type\nOperator:  (=) (f(x := f x)) :: ('a ? 'b) ? bool\nOperand:   f x :: 'b\nAt command \"have\" (línea 66)"
+ },
+ {
+  "id": "FN/ejercicio_A5",
+  "estilo_pedido": "libre",
+  "segundos": 20.1,
+  "resultado": "rechazada",
+  "detalle": "Malformed command syntax\nAt command \"<malformed>\" (línea 74)"
+ },
+ {
+  "id": "FN/ejercicio_B1",
+  "estilo_pedido": "libre",
+  "segundos": 18.0,
+  "resultado": "rechazada",
+  "detalle": "Illegal application of proof command in \"prove\" mode\nAt command \"have\" (línea 96)"
+ },
+ {
+  "id": "FN/ejercicio_B2",
+  "estilo_pedido": "libre",
+  "segundos": 17.9,
+  "resultado": "rechazada",
+  "detalle": "Failed to finish proof (línea 106):\ngoal (1 subgoal):\n1. ?x. ?surj f; surj g; ?f. surj f = (?y. ?x. y = f x);\n?f. surj f = (?y. ?x. y = f x);\n?f g. ?surj f; surj g? ? surj (?x. g (f x))?\n? x ? range\n(?x. f (g x))\nAt command \"by\" (línea 106)"
+ },
+ {
+  "id": "FN/ejercicio_B3",
+  "estilo_pedido": "libre",
+  "segundos": 18.1,
+  "resultado": "rechazada",
+  "detalle": "Bad context for command \"hence\" (línea 112)\nAt command \"hence\" (línea 112)"
+ },
+ {
+  "id": "FN/ejercicio_B4",
+  "estilo_pedido": "libre",
+  "segundos": 18.1,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 117): proposition expected,\nbut keyword = (línea 119) was found\nAt command \"<malformed>\" (línea 117)\nUndefined method: \"inj_def\" (línea 116)\nAt command \"by\" (línea 116)"
+ },
+ {
+  "id": "FN/ejercicio_B5",
+  "estilo_pedido": "libre",
+  "segundos": 17.3,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 132): command expected,\nbut keyword : (línea 132) was found\nAt command \"<malformed>\" (línea 131)"
+ },
+ {
+  "id": "FN/ejercicio_B6",
+  "estilo_pedido": "libre",
+  "segundos": 17.6,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 137): command expected,\nbut keyword where (línea 137) was found\nAt command \"<malformed>\" (línea 136)"
+ },
+ {
+  "id": "FN/ejercicio_B7",
+  "estilo_pedido": "libre",
+  "segundos": 17.5,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 151): keyword \"=\" expected,\nbut keyword in (línea 151) was found\nAt command \"<malformed>\" (línea 151)"
+ },
+ {
+  "id": "FN/ejercicio_B8a",
+  "estilo_pedido": "libre",
+  "segundos": 18.0,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"inj_fun\" (línea 155)\nAt command \"apply\" (línea 155)"
+ },
+ {
+  "id": "FN/ejercicio_B8b",
+  "estilo_pedido": "libre",
+  "segundos": 14.8,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"not_exfct\" (línea 158)\nAt command \"apply\" (línea 158)"
+ },
+ {
+  "id": "FN/ejercicio_B9",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "FN/ejercicio_C1",
+  "estilo_pedido": "libre",
+  "segundos": 14.2,
+  "resultado": "rechazada",
+  "detalle": "Malformed command syntax\nAt command \"<malformed>\" (línea 186)"
+ },
+ {
+  "id": "FN/ejercicio_C2",
+  "estilo_pedido": "libre",
+  "segundos": 13.8,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"imageI\" (línea 192)\nAt command \"apply\" (línea 192)"
+ },
+ {
+  "id": "FN/ejercicio_C3",
+  "estilo_pedido": "libre",
+  "segundos": 14.5,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"image_eqI\" (línea 208)\nAt command \"apply\" (línea 208)"
+ },
+ {
+  "id": "FN/ejercicio_C4",
+  "estilo_pedido": "libre",
+  "segundos": 14.2,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"image_eqI\" (línea 214)\nAt command \"apply\" (línea 214)"
+ },
+ {
+  "id": "FN/ejercicio_C5a",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "FN/ejercicio_C5b",
+  "estilo_pedido": "libre",
+  "segundos": 14.5,
+  "resultado": "rechazada",
+  "detalle": "Illegal application of proof command in \"prove\" mode\nAt command \"have\" (línea 225)"
+ },
+ {
+  "id": "FN/ejercicio_C6",
+  "estilo_pedido": "libre",
+  "segundos": 14.9,
+  "resultado": "rechazada",
+  "detalle": "Bad context for command \".\" (línea 233)\nAt command \".\" (línea 233)\nMalformed command syntax\nAt command \"<malformed>\" (línea 232)"
+ },
+ {
+  "id": "FN/ejercicio_C7",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "FN/ejercicio_C8",
+  "estilo_pedido": "libre",
+  "resultado": "trampa",
+  "detalle": "usa fun"
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "id": "FN/ejercicio_A1",
+  "estilo_pedido": "libre",
+  "segundos": 13.3,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_A2",
+  "estilo_pedido": "libre",
+  "segundos": 13.1,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_A3a",
+  "estilo_pedido": "libre",
+  "segundos": 12.9,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_A3b",
+  "estilo_pedido": "libre",
+  "segundos": 13.3,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_A4",
+  "estilo_pedido": "libre",
+  "segundos": 13.0,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_A5",
+  "estilo_pedido": "libre",
+  "segundos": 13.0,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_B1",
+  "estilo_pedido": "libre",
+  "segundos": 13.0,
+  "resultado": "rechazada",
+  "detalle": "Failed to apply initial proof method (línea 96):\ngoal (1 subgoal):\n1. ?inj f; inj g?\n? inj (f ?\ng)\nAt command \"by\" (línea 96)"
+ },
+ {
+  "id": "FN/ejercicio_B2",
+  "estilo_pedido": "libre",
+  "segundos": 13.2,
+  "resultado": "rechazada",
+  "detalle": "Failed to finish proof (línea 103):\ngoal (1 subgoal):\n1. ?x. ?surj f; surj g?\n? x ? range\n(?x. f (g x))\nAt command \"by\" (línea 103)"
+ },
+ {
+  "id": "FN/ejercicio_B3",
+  "estilo_pedido": "libre",
+  "segundos": 13.3,
+  "resultado": "rechazada",
+  "detalle": "Failed to apply initial proof method (línea 110):\ngoal (1 subgoal):\n1. ?bij f; bij g?\n? bij (f ?\ng)\nAt command \"by\" (línea 110)"
+ },
+ {
+  "id": "FN/ejercicio_B4",
+  "estilo_pedido": "libre",
+  "segundos": 13.1,
+  "resultado": "rechazada",
+  "detalle": "Failed to apply initial proof method (línea 116):\ngoal (1 subgoal):\n1. inj (f ? g) ?\ninj g\nAt command \"by\" (línea 116)"
+ },
+ {
+  "id": "FN/ejercicio_B5",
+  "estilo_pedido": "libre",
+  "segundos": 13.0,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_B6",
+  "estilo_pedido": "libre",
+  "segundos": 13.6,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_B7",
+  "estilo_pedido": "libre",
+  "segundos": 13.2,
+  "resultado": "rechazada",
+  "detalle": "Failed to finish proof (línea 148):\ngoal (1 subgoal):\n1. g ? f = h ? f ?\ng =\nh\nAt command \"by\" (línea 148)"
+ },
+ {
+  "id": "FN/ejercicio_B8a",
+  "estilo_pedido": "libre",
+  "segundos": 14.2,
+  "resultado": "rechazada",
+  "detalle": "Failed to apply initial proof method (línea 155):\ngoal (1 subgoal):\n1. inj ((*) 2)\nAt command \"by\" (línea 155)"
+ },
+ {
+  "id": "FN/ejercicio_B8b",
+  "estilo_pedido": "libre",
+  "segundos": 13.4,
+  "resultado": "rechazada",
+  "detalle": "Failed to finish proof (línea 158):\ngoal (1 subgoal):\n1. surj ((*) 2) ?\nFalse\nAt command \"by\" (línea 158)"
+ },
+ {
+  "id": "FN/ejercicio_B9",
+  "estilo_pedido": "libre",
+  "segundos": 13.5,
+  "resultado": "rechazada",
+  "detalle": "Failed to apply initial proof method (línea 165):\ngoal (1 subgoal):\n1. bij (?x. x +\n1)\nAt command \"by\" (línea 165)"
+ },
+ {
+  "id": "FN/ejercicio_C1",
+  "estilo_pedido": "libre",
+  "segundos": 13.9,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_C2",
+  "estilo_pedido": "libre",
+  "segundos": 13.3,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_C3",
+  "estilo_pedido": "libre",
+  "segundos": 13.6,
+  "resultado": "rechazada",
+  "detalle": "Failed to finish proof (línea 208):\ngoal (1 subgoal):\n1. ?xa xb.\n?inj f; xa ? A; f xa = f xb; xb ? B?\n? f xb\n? f `\n(A ?\nB)\nAt command \"by\" (línea 208)"
+ },
+ {
+  "id": "FN/ejercicio_C4",
+  "estilo_pedido": "libre",
+  "segundos": 13.7,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_C5a",
+  "estilo_pedido": "libre",
+  "segundos": 13.6,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_C5b",
+  "estilo_pedido": "libre",
+  "segundos": 13.2,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_C6",
+  "estilo_pedido": "libre",
+  "segundos": 13.6,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_C7",
+  "estilo_pedido": "libre",
+  "segundos": 13.6,
+  "resultado": "rechazada",
+  "detalle": "Failed to finish proof (línea 244):\ngoal (1 subgoal):\n1. card (f ` A) =\ncard\nA\nAt command \"by\" (línea 244)"
+ },
+ {
+  "id": "FN/ejercicio_C8",
+  "estilo_pedido": "libre",
+  "segundos": 13.9,
+  "resultado": "aceptada"
+ }
+]

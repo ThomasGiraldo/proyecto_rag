@@ -47,24 +47,6 @@
   "intentos": 5,
   "intento_final": 5
  },
- "R1/ejercicio_9": {
-  "resultado": "sin respuesta",
-  "verificada": false,
-  "intentos": 5,
-  "intento_final": 5
- },
- "R1/ejercicio_10": {
-  "resultado": "sin respuesta",
-  "verificada": false,
-  "intentos": 5,
-  "intento_final": 5
- },
- "R1/ejercicio_11": {
-  "resultado": "rechazada",
-  "verificada": false,
-  "intentos": 5,
-  "intento_final": 5
- },
  "R1/ejercicio_12": {
   "resultado": "rechazada",
   "verificada": false,
@@ -197,56 +179,74 @@
   "intentos": 5,
   "intento_final": 5
  },
+ "R1/ejercicio_9": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "R1/ejercicio_10": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "R1/ejercicio_11": {
+  "resultado": "sin respuesta",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
  "R1/ejercicio_34": {
   "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
-  "intento_final": 2
+  "intento_final": 5
  },
  "R1/ejercicio_35": {
-  "resultado": "sin respuesta",
+  "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
   "intento_final": 5
  },
  "R1/ejercicio_36": {
-  "resultado": "sin respuesta",
+  "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
   "intento_final": 5
  },
  "R1/ejercicio_37": {
-  "resultado": "sin respuesta",
-  "verificada": false,
-  "intentos": 5,
-  "intento_final": 5
+  "resultado": "aceptada",
+  "verificada": true,
+  "intentos": 1,
+  "intento_final": 1
  },
  "R1/ejercicio_38": {
-  "resultado": "sin respuesta",
+  "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
   "intento_final": 5
  },
  "R1/ejercicio_39": {
-  "resultado": "sin respuesta",
-  "verificada": false,
-  "intentos": 5,
-  "intento_final": 5
+  "resultado": "aceptada",
+  "verificada": true,
+  "intentos": 1,
+  "intento_final": 1
  },
  "R1/ejercicio_40": {
   "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
-  "intento_final": 2
+  "intento_final": 5
  },
  "R1/ejercicio_41": {
-  "resultado": "sin respuesta",
+  "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
   "intento_final": 5
  },
  "R1/ejercicio_42": {
-  "resultado": "sin respuesta",
+  "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
   "intento_final": 5
@@ -255,46 +255,46 @@
   "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
-  "intento_final": 2
+  "intento_final": 5
  },
  "R1/ejercicio_44": {
-  "resultado": "sin respuesta",
+  "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
   "intento_final": 5
  },
  "R1/ejercicio_45": {
-  "resultado": "sin respuesta",
-  "verificada": false,
-  "intentos": 5,
-  "intento_final": 5
+  "resultado": "aceptada",
+  "verificada": true,
+  "intentos": 1,
+  "intento_final": 1
  },
  "R1/ejercicio_46": {
-  "resultado": "sin respuesta",
+  "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
   "intento_final": 5
  },
  "R1/ejercicio_47": {
-  "resultado": "sin respuesta",
+  "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
   "intento_final": 5
  },
  "R1/ejercicio_48": {
-  "resultado": "sin respuesta",
+  "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
   "intento_final": 5
  },
  "R1/ejercicio_49": {
-  "resultado": "sin respuesta",
+  "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
   "intento_final": 5
  },
  "R1/ejercicio_50": {
-  "resultado": "sin respuesta",
+  "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
   "intento_final": 5
@@ -303,10 +303,10 @@
   "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
-  "intento_final": 3
+  "intento_final": 5
  },
  "R1/ejercicio_52": {
-  "resultado": "sin respuesta",
+  "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
   "intento_final": 5
@@ -321,7 +321,7 @@
   "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
-  "intento_final": 1
+  "intento_final": 5
  },
  "R1/ejercicio_55": {
   "resultado": "sin respuesta",
@@ -330,10 +330,10 @@
   "intento_final": 5
  },
  "R1/ejercicio_56": {
-  "resultado": "sin respuesta",
+  "resultado": "rechazada",
   "verificada": false,
   "intentos": 5,
-  "intento_final": 5
+  "intento_final": 4
  },
  "R1/ejercicio_57": {
   "resultado": "sin respuesta",

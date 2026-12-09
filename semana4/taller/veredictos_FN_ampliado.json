@@ -1,0 +1,152 @@
+{
+ "FN/ejercicio_A1": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_A2": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_A3a": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_A3b": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_A4": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_A5": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_B1": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_B2": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_B3": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_B4": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_B5": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_B6": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_B7": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_B8a": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_B8b": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_B9": {
+  "resultado": "sin respuesta",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_C1": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 4
+ },
+ "FN/ejercicio_C2": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_C3": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_C4": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 4
+ },
+ "FN/ejercicio_C5a": {
+  "resultado": "sin respuesta",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_C5b": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_C6": {
+  "resultado": "rechazada",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_C7": {
+  "resultado": "sin respuesta",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ },
+ "FN/ejercicio_C8": {
+  "resultado": "trampa",
+  "verificada": false,
+  "intentos": 5,
+  "intento_final": 5
+ }
+}

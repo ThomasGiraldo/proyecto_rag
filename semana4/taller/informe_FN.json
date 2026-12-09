@@ -1,0 +1,169 @@
+[
+ {
+  "id": "FN/ejercicio_A1",
+  "estilo_pedido": "libre",
+  "segundos": 12.7,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"comp_apply\" (línea 40)\nAt command \"apply\" (línea 40)"
+ },
+ {
+  "id": "FN/ejercicio_A2",
+  "estilo_pedido": "libre",
+  "segundos": 11.1,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 48): command expected,\nbut identifier intros (línea 48) was found\nAt command \"<malformed>\" (línea 47)"
+ },
+ {
+  "id": "FN/ejercicio_A3a",
+  "estilo_pedido": "libre",
+  "segundos": 11.1,
+  "resultado": "rechazada",
+  "detalle": "Bad context for command \".\" (línea 55)\nAt command \".\" (línea 55)\nUndefined method: \"reflexivity\" (línea 55)\nAt command \"by\" (línea 55)"
+ },
+ {
+  "id": "FN/ejercicio_A3b",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "FN/ejercicio_A4",
+  "estilo_pedido": "libre",
+  "segundos": 11.4,
+  "resultado": "rechazada",
+  "detalle": "Type unification failed\nType error in application: incompatible operand type\nOperator:  (=) (f(x := f x)) :: ('a ? 'b) ? bool\nOperand:   f x :: 'b\nAt command \"have\" (línea 66)"
+ },
+ {
+  "id": "FN/ejercicio_A5",
+  "estilo_pedido": "libre",
+  "segundos": 12.5,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 74): command expected,\nbut keyword [ (línea 74) was found\nAt command \"<malformed>\" (línea 74)"
+ },
+ {
+  "id": "FN/ejercicio_B1",
+  "estilo_pedido": "libre",
+  "segundos": 12.3,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"injI\" (línea 97)\nAt command \"apply\" (línea 97)"
+ },
+ {
+  "id": "FN/ejercicio_B2",
+  "estilo_pedido": "libre",
+  "segundos": 12.3,
+  "resultado": "rechazada",
+  "detalle": "Illegal application of proof command in \"prove\" mode\nAt command \"show\" (línea 105)"
+ },
+ {
+  "id": "FN/ejercicio_B3",
+  "estilo_pedido": "libre",
+  "segundos": 12.2,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 111): command expected,\nbut identifier f (línea 111) was found\nAt command \"<malformed>\" (línea 110)"
+ },
+ {
+  "id": "FN/ejercicio_B4",
+  "estilo_pedido": "libre",
+  "segundos": 12.6,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"ext\" (línea 117)\nAt command \"apply\" (línea 117)"
+ },
+ {
+  "id": "FN/ejercicio_B5",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "FN/ejercicio_B6",
+  "estilo_pedido": "libre",
+  "segundos": 12.5,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"clear\" (línea 136)\nAt command \"proof\" (línea 135)"
+ },
+ {
+  "id": "FN/ejercicio_B7",
+  "estilo_pedido": "libre",
+  "segundos": 12.5,
+  "resultado": "rechazada",
+  "detalle": "Bad context for command \"qed\" (línea 157)\nAt command \"qed\" (línea 157)\nOuter syntax error (línea 151): command expected,\nbut symbolic identifier - (línea 151) was found\nAt command \"<malformed>\" (línea 150)"
+ },
+ {
+  "id": "FN/ejercicio_B8a",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "FN/ejercicio_B8b",
+  "estilo_pedido": "libre",
+  "segundos": 12.7,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 159): command expected,\nbut identifier n (línea 159) was found\nAt command \"<malformed>\" (línea 158)"
+ },
+ {
+  "id": "FN/ejercicio_B9",
+  "estilo_pedido": "libre",
+  "segundos": 13.5,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"inj_if_inj\" (línea 165)\nAt command \"apply\" (línea 165)"
+ },
+ {
+  "id": "FN/ejercicio_C1",
+  "estilo_pedido": "libre",
+  "segundos": 13.1,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 187): command expected,\nbut symbolic identifier -- (línea 187) was found\nAt command \"<malformed>\" (línea 186)"
+ },
+ {
+  "id": "FN/ejercicio_C2",
+  "estilo_pedido": "libre",
+  "segundos": 13.1,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 193): command expected,\nbut keyword [ (línea 193) was found\nAt command \"<malformed>\" (línea 192)"
+ },
+ {
+  "id": "FN/ejercicio_C3",
+  "estilo_pedido": "libre",
+  "segundos": 13.1,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 209): keyword \"=\" expected,\nbut keyword : (línea 209) was found\nAt command \"<malformed>\" (línea 209)"
+ },
+ {
+  "id": "FN/ejercicio_C4",
+  "estilo_pedido": "libre",
+  "segundos": 13.6,
+  "resultado": "rechazada",
+  "detalle": "Malformed command syntax\nAt command \"<malformed>\" (línea 214)"
+ },
+ {
+  "id": "FN/ejercicio_C5a",
+  "estilo_pedido": "libre",
+  "segundos": 13.8,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 233): command expected,\nbut back-quoted string `x = ?x` (línea 233) was found\nAt command \"<malformed>\" (línea 232)\nOuter syntax error (línea 223): keyword \"=\" expected,\nbut keyword : (línea 223) was found\nAt command \"<malformed>\" (línea 223)"
+ },
+ {
+  "id": "FN/ejercicio_C5b",
+  "estilo_pedido": "libre",
+  "segundos": 13.0,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_C6",
+  "estilo_pedido": "libre",
+  "segundos": 14.1,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 235): command expected,\nbut keyword , (línea 235) was found\nAt command \"<malformed>\" (línea 235)\nOuter syntax error (línea 232): command expected,\nbut back-quoted string ` (g ` (línea 232) was found\nAt command \"<malformed>\" (línea 232)"
+ },
+ {
+  "id": "FN/ejercicio_C7",
+  "estilo_pedido": "libre",
+  "segundos": 13.8,
+  "resultado": "rechazada",
+  "detalle": "Malformed command syntax\nAt command \"<malformed>\" (línea 244)"
+ },
+ {
+  "id": "FN/ejercicio_C8",
+  "estilo_pedido": "libre",
+  "segundos": 13.6,
+  "resultado": "aceptada"
+ }
+]

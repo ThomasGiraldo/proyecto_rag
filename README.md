@@ -2,7 +2,7 @@
 
 Proyecto final de Razonamiento Automático · UNAL Manizales · 2026-II
 Prof. Fabián Serrano · Asesoría: Carlos Orrego
-Grupo 2 (tema asignado: **Funciones**) · Integrantes: Tatiana Valencia, Samuel Efrén Castro, Mariana Zapata Bedoya
+Grupo 2 (tema asignado: **Funciones**) · Integrantes: Thomas Giraldo, Samuel Efrén Castro, Mariana Zapata Bedoya
 
 > **El modelo propone; Isabelle decide.** El asistente busca en los
 > documentos del curso, le pide una demostración a un modelo de lenguaje

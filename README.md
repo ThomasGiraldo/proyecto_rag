@@ -23,14 +23,16 @@ resuelta. La lista de cambios está en la sección 6.
 |---|---|
 | `Recursos/` | kit del profesor: `verificador.py` (adaptado a Windows), `evaluar.py`, `benchmark_R1.json`… |
 | `ConjuntoDatos/` | el corpus: teorías `.thy`, libros de Alonso y diapositivas; `Ampliacion_funciones/` es la ampliación del grupo (`Fun.thy`, `prog-prove.pdf`) |
-| `semana1/taller` | configuración 1 (solo el modelo) y sus resultados |
-| `semana2/taller` | búsqueda (BM25), configuración 2 y sus resultados |
-| `semana3/taller` | bucle con Isabelle, configuración 3 y sus resultados |
-| `semana4/taller` | análisis (`tabla.py`, `errores.py`) y el asistente sobre la relación de Funciones (FN) |
+| `semanaN/taller` | el código de cada semana tal como lo entregó el curso (solo tres archivos modificados, ver sección 6) |
+| **`semanaN/cambios`** | **lo que hizo el grupo esa semana**: scripts propios, resultados y registros. Cada una tiene un `README.md` |
+| `semana1/cambios` | resultados de la configuración 1 (solo el modelo) |
+| `semana2/cambios` | resultados de la configuración 2 (con búsqueda) y el índice anterior a la ampliación |
+| `semana3/cambios` | **la prueba en vivo** (`vivo.py`, `Sustentacion.thy`), configuración 3, control y sus resultados |
+| `semana4/cambios` | la relación de Funciones (FN): benchmark, línea fija, asistente, corpus ampliado |
 | `proyecto/funciones/` | **`Soluciones_funciones.thy`** (entrega) y la explicación de cada demostración |
 | `proyecto/` | informe, scripts de corrida y una formalización de práctica (ordenamiento por inserción) |
 
-Cada carpeta `taller` guarda sus **registros** (`registros/*.jsonl`, requisito
+Cada carpeta `cambios` guarda sus **registros** (`registros/*.jsonl`, requisito
 R5): pasajes recuperados, mensajes enviados al modelo, cada respuesta,
 cada veredicto de Isabelle y su error.
 
@@ -84,8 +86,16 @@ python paso1_verificar.py             # buena: ACEPTADA, mala: RECHAZADA, auto: 
 
 ## 4. Uso
 
-**Demostrar un ejercicio, con cada intento y el veredicto** (lo que se
-muestra en la sustentación):
+**Prueba en vivo de la sustentación** (un ejercicio nuevo): escribir el
+enunciado en `semana3/cambios/Sustentacion.thy`, guardar y correr
+
+```bash
+cd semana3/cambios
+python vivo.py                        # estilo libre
+python vivo.py dn                     # solo deducción natural
+```
+
+**Demostrar un ejercicio de R1, con cada intento y el veredicto:**
 
 ```bash
 cd semana3/taller
@@ -99,7 +109,7 @@ caso muestra el último intento marcado como INCORRECTO).
 **Un benchmark cualquiera** (por ejemplo, la relación de Funciones):
 
 ```bash
-cd semana4/taller
+cd semana4/cambios
 python ../../Recursos/construir_benchmark.py ../../ConjuntoDatos/TeoriasIsabelle/Ejercicios/Ejercicios_funciones.thy --relacion FN --estilo libre > bench_FN.json
 python correr_retomar.py bench_FN.json FN
 python ../../Recursos/evaluar.py bench_FN.json respuestas_FN.json --informe informe_FN.json
@@ -140,9 +150,10 @@ En Windows, los comandos que guardan con `>` deben correrse en **cmd**
 |---|---|---|
 | `Recursos/verificador.py` | Llama a Isabelle a través del Cygwin de Isabelle y lee la salida en UTF-8. En macOS y Linux se comporta igual que el original. | El original solo funciona en macOS y Linux. |
 | `semana1/taller/modelo.py` | Espera al modelo 400 s en vez de 120 s. | En un portátil sin GPU, el 30 % de los intentos de la configuración 3 se agotaban por tiempo. |
-| `semana3/taller/config3_retomar.py`, `semana4/taller/correr_retomar.py` | Iguales a `config3.py` y `correr.py`, pero guardan tras cada pregunta y retoman si se interrumpen. | Las corridas tardan horas. |
-| `semana3/taller/demostrar_control.py`, `config3_control.py` | El control del paso 11 de la semana 3: cinco intentos sin devolver el error. | Separar el aporte de la corrección del de insistir. |
+| `semana3/cambios/config3_retomar.py`, `semana4/cambios/correr_retomar.py` | Iguales a `config3.py` y `correr.py`, pero guardan tras cada pregunta y retoman si se interrumpen. | Las corridas tardan horas. |
+| `semana3/cambios/demostrar_control.py`, `config3_control.py` | El control del paso 11 de la semana 3: cinco intentos sin devolver el error. | Separar el aporte de la corrección del de insistir. |
 | `semana3/taller/demostrar.py` | Si el mejor intento es «trampa», la respuesta se entrega vacía (el registro lo conserva). | Una respuesta clasificada como trampa anula el componente de verificación. |
+| `semana3/cambios/vivo.py`, `Sustentacion.thy` | La prueba en vivo: se escribe el enunciado y `vivo.py` lo convierte en benchmark y corre el asistente. | Para la sustentación. |
 | `.gitignore` | Ya no excluye registros, respuestas ni informes. | La entrega los pide. |
 | `proyecto/` | Soluciones, informe, scripts y la formalización de práctica. | — |
 

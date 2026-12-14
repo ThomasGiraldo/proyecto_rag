@@ -8,6 +8,7 @@
 import os, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(AQUI, "..", "taller"))   # el asistente de clase
 sys.path.insert(0, os.path.join(AQUI, "..", "..", "semana1", "taller"))
 sys.path.insert(0, os.path.join(AQUI, "..", "..", "semana2", "taller"))
 

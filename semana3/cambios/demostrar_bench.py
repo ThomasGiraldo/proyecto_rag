@@ -3,11 +3,12 @@
 # benchmark con construir_benchmark.py y se le pasa aqui. Muestra cada intento, el error
 # de Isabelle y el veredicto final (mismas funciones de demostrar.py).
 # Uso (desde semana3/taller):
-#   python demostrar_bench.py ..\..\semana4\taller\bench_FN.json C8      (por nombre)
+#   python demostrar_bench.py ..\..\semana4\cambios\bench_FN.json C8      (por nombre)
 #   python demostrar_bench.py nuevo.json 1                              (por numero)
 import json, os, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(AQUI, "..", "taller"))   # el asistente de clase
 from demostrar import demostrar, presentar        # tambien deja listas las rutas
 from buscar import cargar
 

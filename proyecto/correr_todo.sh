@@ -7,10 +7,10 @@
 #   bash proyecto/correr_todo.sh                 # todo
 #   bash proyecto/correr_todo.sh c1 c2           # solo algunos (tambien vale c1,c2)
 #
-# Pasos:  c1 = configuracion 1 (solo el modelo)        -> semana1/taller
-#         c2 = configuracion 2 (con busqueda)           -> semana2/taller
-#         c3 = configuracion 3 (busqueda + Isabelle)    -> semana3/taller (config3_retomar.py)
-#         control = paso 11 (insistir sin corregir)     -> semana3/taller (config3_control.py)
+# Pasos:  c1 = configuracion 1 (solo el modelo)        -> semana1/cambios
+#         c2 = configuracion 2 (con busqueda)           -> semana2/cambios
+#         c3 = configuracion 3 (busqueda + Isabelle)    -> semana3/cambios (config3_retomar.py)
+#         control = paso 11 (insistir sin corregir)     -> semana3/cambios (config3_control.py)
 # Antes: Ollama abierto, y el portatil conectado y sin suspension.
 
 export PYTHONIOENCODING="utf-8"
@@ -53,9 +53,9 @@ pedido() {
     return 1
 }
 
-pedido c1      && paso "c1"      "semana1/taller" "config1.py"         "respuestas_config1.json"  "informe_c1.json"
-pedido c2      && paso "c2"      "semana2/taller" "config2.py"         "respuestas_config2.json"  "informe_c2.json"
-pedido c3      && paso "c3"      "semana3/taller" "config3_retomar.py" "respuestas_config3.json"  "informe_c3.json"
-pedido control && paso "control" "semana3/taller" "config3_control.py" "respuestas_control.json"  "informe_control.json"
+pedido c1      && paso "c1"      "semana1/cambios" "../taller/config1.py"         "respuestas_config1.json"  "informe_c1.json"
+pedido c2      && paso "c2"      "semana2/cambios" "../taller/config2.py"         "respuestas_config2.json"  "informe_c2.json"
+pedido c3      && paso "c3"      "semana3/cambios" "config3_retomar.py" "respuestas_config3.json"  "informe_c3.json"
+pedido control && paso "control" "semana3/cambios" "config3_control.py" "respuestas_control.json"  "informe_control.json"
 
-printf '\n%sListo (%s). Los resumenes quedaron en resumen_*.txt de cada carpeta taller.%s\n' "$verde" "$(hora)" "$reset"
+printf '\n%sListo (%s). Los resumenes quedaron en resumen_*.txt de cada carpeta cambios.%s\n' "$verde" "$(hora)" "$reset"

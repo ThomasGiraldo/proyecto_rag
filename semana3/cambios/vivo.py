@@ -9,6 +9,7 @@
 import json, os, re, subprocess, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(AQUI, "..", "taller"))   # el asistente de clase
 args = sys.argv[1:]
 estilo = "dn" if "dn" in args else "libre"
 archivos = [a for a in args if a.endswith(".thy")]

@@ -26,7 +26,7 @@ reset=$'\033[0m'
 
 # ---- 1. configuracion 3 (solo las que faltan) ----
 printf '\n%s===== 1. Configuracion 3, preguntas pendientes (%s) =====%s\n' "$cyan" "$(hora)" "$reset"
-pushd "$raiz/semana3/taller" > /dev/null
+pushd "$raiz/semana3/cambios" > /dev/null
 python3 config3_retomar.py 2>&1 | tee salida_c3_repeticion.txt
 python3 "$evaluar" ../../Recursos/benchmark_R1.json respuestas_config3.json --paralelo 1 --informe informe_c3.json 2>&1 |
     tee resumen_c3.txt
@@ -40,9 +40,9 @@ popd > /dev/null
 
 # ---- 3. benchmark FN y linea fija ----
 printf '\n%s===== 3. Benchmark FN y linea fija "by auto" (%s) =====%s\n' "$cyan" "$(hora)" "$reset"
-pushd "$raiz/semana4/taller" > /dev/null
+pushd "$raiz/semana4/cambios" > /dev/null
 python3 ../../Recursos/construir_benchmark.py ../../ConjuntoDatos/TeoriasIsabelle/Ejercicios/Ejercicios_funciones.thy --relacion FN --estilo libre > bench_FN.json
-python3 respuesta_fija.py bench_FN.json "by auto" > fija_FN.json
+python3 ../taller/respuesta_fija.py bench_FN.json "by auto" > fija_FN.json
 python3 "$evaluar" bench_FN.json fija_FN.json --paralelo 1 --informe informe_fija_FN.json 2>&1 |
     tee resumen_fija_FN.txt
 

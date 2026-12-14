@@ -6,6 +6,7 @@
 import json, os, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(AQUI, "..", "taller"))   # el asistente de clase
 from demostrar import MAX_INTENTOS                # tambien deja listas las rutas
 from demostrar_control import demostrar_control
 from utilidades import registrar

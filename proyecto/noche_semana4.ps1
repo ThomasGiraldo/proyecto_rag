@@ -19,7 +19,7 @@ function Hora { Get-Date -Format 'yyyy-MM-dd HH:mm' }
 
 # ---- 1. configuracion 3 (solo las que faltan) ----
 Write-Host "`n===== 1. Configuracion 3, preguntas pendientes ($(Hora)) =====" -ForegroundColor Cyan
-Push-Location (Join-Path $raiz "semana3\taller")
+Push-Location (Join-Path $raiz "semana3\cambios")
 python config3_retomar.py 2>&1 | Tee-Object -FilePath "salida_c3_repeticion.txt"
 python $evaluar ..\..\Recursos\benchmark_R1.json respuestas_config3.json --paralelo 1 --informe informe_c3.json 2>&1 |
     Tee-Object -FilePath "resumen_c3.txt"
@@ -33,10 +33,10 @@ Pop-Location
 
 # ---- 3. benchmark FN y linea fija ----
 Write-Host "`n===== 3. Benchmark FN y linea fija 'by auto' ($(Hora)) =====" -ForegroundColor Cyan
-Push-Location (Join-Path $raiz "semana4\taller")
+Push-Location (Join-Path $raiz "semana4\cambios")
 $b = python ..\..\Recursos\construir_benchmark.py ..\..\ConjuntoDatos\TeoriasIsabelle\Ejercicios\Ejercicios_funciones.thy --relacion FN --estilo libre
 [IO.File]::WriteAllLines((Join-Path $PWD "bench_FN.json"), $b, $utf8)
-$f = python respuesta_fija.py bench_FN.json "by auto"
+$f = python ..\taller\respuesta_fija.py bench_FN.json "by auto"
 [IO.File]::WriteAllLines((Join-Path $PWD "fija_FN.json"), $f, $utf8)
 python $evaluar bench_FN.json fija_FN.json --paralelo 1 --informe informe_fija_FN.json 2>&1 |
     Tee-Object -FilePath "resumen_fija_FN.txt"

@@ -2,7 +2,7 @@
 # asistente en los ejercicios de Funciones?  Compara dos indices sin usar el modelo:
 # para cada pregunta, los K=3 pasajes que recibiria demostrar.py, y de donde vienen.
 # Uso (desde semana4/taller):
-#   python medir_corpus_FN.py bench_FN.json ..\..\semana2\taller\indice_antes.json ..\..\semana2\taller\indice.json
+#   python medir_corpus_FN.py bench_FN.json ..\..\semana2\cambios\indice_antes.json ..\..\semana2\taller\indice.json
 import collections, json, os, re, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))

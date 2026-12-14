@@ -124,7 +124,7 @@ notas de clase de Fundamentos de Matemáticas). Son libros en prosa, sin
 lemas de Isabelle, y **no alcanzamos a medir su efecto**: los resultados de
 este informe son con `Fun.thy` y `prog-prove.pdf`.
 
-**¿Ayudó a la búsqueda?** Sí (`semana4/taller/medir_corpus_FN.py`, sin
+**¿Ayudó a la búsqueda?** Sí (`semana4/cambios/medir_corpus_FN.py`, sin
 modelo: compara los 3 pasajes que recibe el asistente en cada pregunta de
 FN con el índice anterior y con el ampliado). Cambian los pasajes de
 **21 de las 25** preguntas, y en muchas aparece **el lema exacto de la

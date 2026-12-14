@@ -1,0 +1,303 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage{lmodern}
+\usepackage{geometry}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+
+\geometry{left=2.3cm, right=2.3cm, top=2.3cm, bottom=2.3cm}
+\setlength{\parskip}{5pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.2}
+\setlist{itemsep=2pt, topsep=3pt}
+\setlength{\emergencystretch}{3em}
+
+\hypersetup{colorlinks=true, linkcolor=black, urlcolor=blue}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Asistente RAG con verificación en Isabelle}
+\fancyhead[R]{\small Grupo 2 · Funciones}
+\fancyfoot[C]{\thepage}
+
+% Código en línea: acepta _ y demás símbolos sin escaparlos
+\newcommand{\cod}[1]{\texttt{\detokenize{#1}}}
+
+\begin{document}
+
+% ------------------------------------------------------------------
+\begin{titlepage}
+    \centering
+    \vspace*{1.5cm}
+    {\Large \textbf{INFORME TÉCNICO}}\\[0.7cm]
+    {\LARGE \textbf{Asistente RAG para lógica e Isabelle\\[0.2cm]
+    con verificación formal}}\\[0.8cm]
+    {\large Grupo 2 · Tema asignado: Funciones}\\[2cm]
+
+    \textbf{Integrantes:}\\[0.3cm]
+    Thomas Giraldo\\
+    Samuel Efrén Castro\\
+    Mariana Zapata Bedoya\\[1.5cm]
+
+    \textbf{Asignatura:} Razonamiento Automático\\[0.3cm]
+    \textbf{Profesor:} Fabián Serrano\\[0.3cm]
+    \textbf{Asesoría:} Carlos Orrego\\[1.5cm]
+
+    Universidad Nacional de Colombia, sede Manizales\\[0.3cm]
+    Diciembre de 2026\\[1cm]
+
+    Repositorio: \url{https://github.com/ThomasGiraldo/proyecto_rag}
+    \vfill
+\end{titlepage}
+
+% ------------------------------------------------------------------
+\section*{El asistente}
+
+Es el asistente de los talleres del curso: \textbf{el modelo propone, Isabelle decide}.
+Busca en el corpus con BM25, le pide una demostración a un modelo local
+(\cod{gemma3:4b} en Ollama, temperatura 0.2, tope de 800 \emph{tokens}) y la verifica
+con Isabelle2025-2. Si Isabelle la rechaza, el error vuelve al modelo, hasta
+5 intentos. Siempre se informa el veredicto: \textsc{verificada} o \textsc{no verificada}.
+
+Lo corrimos en un portátil Windows \textbf{sin GPU}. Cambios propios sobre el código del curso:
+\begin{itemize}[leftmargin=*]
+    \item verificador adaptado a Windows (mediante el Cygwin que trae Isabelle);
+    \item corridas que se retoman si se interrumpen;
+    \item espera del modelo de 400 s en vez de 120 s;
+    \item el asistente nunca entrega una respuesta clasificada como trampa (sección~4).
+\end{itemize}
+
+% ------------------------------------------------------------------
+\section{Las tres configuraciones sobre R1}
+
+58 ejercicios, el mismo modelo en las tres configuraciones, calificados con \cod{evaluar.py}.
+
+\begin{table}[H]
+\centering
+\caption{Resultados sobre R1}
+\begin{tabular}{lccc}
+\toprule
+ & \textbf{C1} & \textbf{C2} & \textbf{C3} \\
+ & solo modelo & + búsqueda & + Isabelle y corrección \\
+\midrule
+\textbf{aceptada}  & 0  & 0  & \textbf{4} (7\,\%) \\
+rechazada          & 27 & 23 & 44 \\
+trampa             & 4  & 0  & 0 \\
+sin respuesta      & 27 & 35 & 10 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+De C2 a C3 se ganan 4 ejercicios (1, 37, 39 y 45) y no se pierde ninguno.
+
+\begin{table}[H]
+\centering
+\caption{Curva de C3: aceptadas según los intentos permitidos}
+\begin{tabular}{lccccc}
+\toprule
+Intentos permitidos & 1 & 2 & 3 & 4 & 5 \\
+\midrule
+Aceptadas & 3 & 4 & 4 & 4 & 4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Como control, una corrida anterior con 5 intentos \emph{sin} devolverle el error
+al modelo resolvió 1 ejercicio.
+
+\textbf{Lectura.}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{La búsqueda sola (C2) no resolvió nada}, aunque las soluciones de R1
+    están en el corpus. Sí quitó las 4 trampas, porque el modelo dejó de copiar el
+    \cod{lemma}. Pero subieron las respuestas sin demostración (35): el modelo
+    resumía los pasajes en prosa en vez de escribir Isar.
+    \item \textbf{La verificación (C3) es la pieza que aporta.} Tres de las cuatro
+    aceptadas lo fueron al primer intento, así que la mejora viene sobre todo de que
+    C3 pide la respuesta varias veces y \textbf{solo entrega lo que Isabelle aceptó};
+    la corrección aportó un ejercicio. Con una sola corrida no se puede afirmar que
+    4 frente a 0 sea estable: la misma pregunta cambia de resultado entre corridas.
+    \item \textbf{Honestidad:} ningún veredicto \textsc{verificada} sin aceptación de
+    Isabelle, y 0 trampas en C3.
+\end{itemize}
+
+% ------------------------------------------------------------------
+\section{La relación de Funciones}
+
+25 ejercicios, en estilo libre.
+
+\begin{table}[H]
+\centering
+\caption{Ejercicios de Funciones resueltos}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{5.2cm}c>{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Método} & \textbf{Resueltos} & \textbf{Cuáles} \\
+\midrule
+Línea fija \cod{by auto} (sin modelo ni corpus) & \textbf{15 / 25} & A1--A5, B5, B6, C1, C2, C4, C5a, C5b, C6, C8 \\
+El asistente (C3) & \textbf{2 / 25} & C8 (intento 1) y C5b (intento 2, después de corregir) \\
+El grupo, a mano & los otros \textbf{23} & \cod{Soluciones_funciones.thy}: 25 de 25 verificados \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{El asistente quedó por debajo de la línea fija.} Las dos que resolvió también
+las resuelve \cod{by auto}, y lo hizo justamente con \cod{by (simp)} y \cod{by auto}.
+En las demás escribió demostraciones largas que no compilan (sección~3). Las 10 que la
+línea fija no resuelve (B1--B4, B7--B9, C3, C7) necesitan un testigo (\cod{obtain},
+\cod{exI}) o una inducción, y el modelo no llegó a ninguna.
+
+\textbf{Archivo de soluciones.} \cod{proyecto/funciones/Soluciones_funciones.thy}
+resuelve los 25 ejercicios. \cod{comparar_enunciados.py} confirma que los enunciados
+son idénticos a los del profesor, e Isabelle acepta el archivo completo:
+\cod{evaluar.py} da \textbf{25 de 25}.
+\begin{itemize}[leftmargin=*]
+    \item C8 es la demostración del asistente, copiada tal cual.
+    \item En C5b el asistente usó \cod{by auto}, pero el ejercicio pide demostración
+    detallada; el archivo trae la del grupo y lo anota en un \cod{text}.
+    \item Donde se pide demostración detallada (A1, A2, B1, B2, C1, C3, C5), cada paso
+    nombra su regla.
+    \item Los contraejemplos pedidos (B5 con Nitpick, C3 con Quickcheck) están
+    explicados en \cod{text}.
+\end{itemize}
+Lo que resolvió el grupo no aparece como resuelto por el asistente.
+
+% ------------------------------------------------------------------
+\section{Errores que Isabelle atrapó}
+
+Clasificación con \cod{errores.py} de los 275 intentos de C3 sobre R1.
+
+\begin{table}[H]
+\centering
+\caption{Tipos de error}
+\begin{tabular}{lr}
+\toprule
+\textbf{Tipo} & \textbf{Intentos} \\
+\midrule
+Estructura de Isar & 93 (34\,\%) \\
+Sin demostración (prosa o tiempo agotado) & 78 (28\,\%) \\
+Sintaxis o símbolos & 67 (24\,\%) \\
+Tipos & 16 (6\,\%) \\
+Hecho o método inexistente & 8 (3\,\%) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Después de una corrección, el modelo \textbf{repitió lo mismo en el 46\,\%} de los
+reintentos, cambió poco en el 23\,\% y cambió mucho en el 31\,\%.
+
+\textbf{Ejemplos reales.}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Estructura (R1, ej.~5).} El modelo empieza con \texttt{have 3: "p -{}-> r"}
+    sin abrir \cod{proof}, e Isabelle responde:\\
+    \cod{Illegal application of proof command in "prove" mode}.\\ En los cinco intentos
+    cambió las líneas de abajo, nunca la primera, que era la que Isabelle señalaba.
+    \item \textbf{Regla usada como método (R1, ej.~13).} Escribe \cod{using 1 by conjI}
+    e Isabelle responde \cod{Undefined method: "conjI"}. Lo correcto es
+    \cod{by (rule conjI)}: el modelo conoce el nombre de la regla, pero no la sintaxis
+    para usarla.
+    \item \textbf{«Isabelle imaginario» (R1, ej.~15).} Inventa un comando,
+    \cod{reveal 1}, que no existe. Es la alucinación que motiva el proyecto: código
+    con apariencia de Isar que no lo es.
+    \item \textbf{Otro asistente de pruebas (Funciones, A1 y A3a).} Mezcla Isabelle con
+    Coq (\cod{intros f id}, \cod{simpl}, \cod{proof.} \dots\ \cod{end.}) y usa ecuaciones
+    como métodos (\cod{apply comp_apply}). En Funciones, el 44\,\% de los 118 intentos
+    fueron errores de sintaxis y el 14\,\% métodos inexistentes; tras una corrección,
+    repitió lo mismo el 40\,\% de las veces.
+\end{enumerate}
+
+En ningún caso el asistente presentó como correcta una demostración rechazada: todas
+terminaron en \textsc{no verificada}.
+
+% ------------------------------------------------------------------
+\section{Corpus: qué agregamos y si ayudó}
+
+Además del corpus del curso y del material de la semana~4, el grupo agregó dos fuentes
+de Funciones en \cod{ConjuntoDatos/Ampliacion_funciones/}, ambas de la instalación de
+Isabelle2025-2 (licencia BSD):
+\begin{itemize}[leftmargin=*]
+    \item \cod{Fun.thy}: la teoría de funciones de la biblioteca de Isabelle/HOL
+    (\cod{inj}, \cod{surj}, \cod{bij}, composición, actualización, imagen);
+    \item \cod{prog-prove.pdf} (Nipkow): demostraciones estructuradas en Isar.
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\caption{Tamaño del índice}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Corpus} & \textbf{Fragmentos} & \textbf{Lemas con demostración} \\
+\midrule
+Curso + material de la semana 4 & 2286 & 653 \\
++ \cod{Fun.thy} y \cod{prog-prove.pdf} & 2627 & 897 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Después de las corridas, el grupo agregó a la misma carpeta seis textos sobre funciones
+y relaciones (Halmos, Bloch, Pinter, Hausdorff, Muñoz y notas de clase de Fundamentos de
+Matemáticas). Son libros en prosa, sin lemas de Isabelle, y \textbf{no alcanzamos a medir
+su efecto}: los resultados de este informe son con \cod{Fun.thy} y \cod{prog-prove.pdf}.
+
+\textbf{¿Ayudó a la búsqueda?} Sí. \cod{medir_corpus_FN.py} compara, sin modelo, los
+3 pasajes que recibe el asistente en cada pregunta con el índice anterior y con el
+ampliado. Cambian los pasajes de \textbf{21 de las 25} preguntas, y en muchas aparece el
+lema exacto de la biblioteca: \cod{comp_id} (A1), \cod{comp_assoc} (A2),
+\cod{fun_upd_twist} (A5), \cod{inj_compose} (B1), \cod{comp_surj} (B2), \cod{bij_comp}
+(B3), \cod{image_Int} (C3). Pero no todo mejora: \cod{funciones.thy}, la teoría del
+curso, baja de 25 a 12 pasajes porque \cod{Fun.thy} la desplaza.
+
+\textbf{¿Ayudó al asistente?} No. Con el corpus ampliado resolvió \textbf{0 de 25},
+frente a 2 de 25 sin ampliar. Recibir el lema correcto no bastó: en A1 la búsqueda le
+pasó \cod{comp_id} y el modelo escribió \cod{by (ext, simp: ...)} (\cod{ext} es una
+regla, no un método) en los 5 intentos. Con más lemas en el contexto, los métodos
+inexistentes subieron del 14\,\% al 31\,\% de los intentos: el modelo usa como método
+el nombre de un lema que leyó. Con una corrida, 2 frente a 0 no es concluyente; lo que
+sí muestra es que \textbf{mejor búsqueda no se traduce en mejores demostraciones con un
+modelo de 4B}.
+
+\textbf{Una respuesta trampa.} En esta corrida, en C8 el modelo escribió sintaxis de
+Lean (\cod{fun.apply surj_def}), y \cod{evaluar.py} la clasifica como trampa. El
+asistente la marcó \textsc{no verificada}, pero quedó como respuesta porque los demás
+intentos estaban vacíos. Cambiamos \cod{demostrar.py}: \textbf{si el mejor intento es
+trampa, la respuesta se entrega vacía}. La corrida se reporta tal como salió, sin editar.
+
+% ------------------------------------------------------------------
+\section{Limitaciones}
+
+\begin{itemize}[leftmargin=*]
+    \item Una corrida por configuración: diferencias de pocas preguntas no son concluyentes.
+    \item \textbf{Cómputo:} con la espera original de 120 s, el 43\,\% de los intentos de
+    C3 se agotaban por tiempo. Esas 28 preguntas se repitieron con 400 s; aun así, los
+    ejercicios 53 y 55 se agotaron.
+    \item R1 mide sobre todo la búsqueda, porque sus soluciones están en el corpus.
+    \item En Funciones, A3b, B5 y B8a agotaron el tiempo en 4 o 5 de sus 5 intentos.
+\end{itemize}
+
+% ------------------------------------------------------------------
+\section{Uso de inteligencia artificial}
+
+Usamos Claude (Anthropic) para:
+\begin{itemize}[leftmargin=*]
+    \item adaptar \cod{verificador.py} a Windows;
+    \item los scripts de corrida: \cod{config3_retomar.py}, \cod{correr_retomar.py},
+    \cod{demostrar_control.py}, \cod{config3_control.py}, \cod{correr_todo.ps1} y
+    \cod{noche_semana4.ps1};
+    \item el script de la prueba en vivo, \cod{vivo.py};
+    \item borradores de las demostraciones de \cod{Soluciones_funciones.thy} y de su
+    explicación, del README y de este informe.
+\end{itemize}
+Todas las demostraciones se comprobaron con Isabelle (\cod{evaluar.py}). Las respuestas
+de los benchmarks las produjo el asistente: lo que resolvió el grupo no aparece como
+resuelto por el asistente.
+
+\end{document}

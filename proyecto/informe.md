@@ -1,7 +1,7 @@
 # Informe — Asistente RAG para lógica e Isabelle con verificación formal
 
 Razonamiento Automático · UNAL Manizales · 2026-II · **Grupo 2 (Funciones)**
-Integrantes: Tatiana Valencia, Samuel Efrén Castro, Mariana Zapata Bedoya · Repositorio: <https://github.com/ThomasGiraldo/proyecto_rag>
+Integrantes: Thomas Giraldo, Samuel Efrén Castro, Mariana Zapata Bedoya · Repositorio: <https://github.com/ThomasGiraldo/proyecto_rag>
 
 **Asistente.** Es el de los talleres del curso: búsqueda BM25 sobre el
 corpus, modelo local `gemma3:4b` (Ollama, temperatura 0.2, tope de 800
@@ -117,6 +117,12 @@ fuentes sugeridas:
 
 El índice pasó de 2286 a **2627 fragmentos** y de 653 a **897 lemas con
 demostración**.
+
+Después de las corridas, el grupo agregó a la misma carpeta seis textos
+sobre funciones y relaciones (Halmos, Bloch, Pinter, Hausdorff, Muñoz y las
+notas de clase de Fundamentos de Matemáticas). Son libros en prosa, sin
+lemas de Isabelle, y **no alcanzamos a medir su efecto**: los resultados de
+este informe son con `Fun.thy` y `prog-prove.pdf`.
 
 **¿Ayudó a la búsqueda?** Sí (`semana4/taller/medir_corpus_FN.py`, sin
 modelo: compara los 3 pasajes que recibe el asistente en cada pregunta de

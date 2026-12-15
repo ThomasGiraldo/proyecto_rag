@@ -1,4 +1,4 @@
-# Experimento con Qwen2.5-Coder 7B (anexo A.2 del informe)
+# Experimento con Qwen2.5-Coder 7B (sección 5 del informe)
 
 Hecho **después de la entrega** (14 y 15 de diciembre de 2026) por Samuel Efrén Castro,
 con el mismo asistente y `qwen2.5-coder:7b` en Ollama en vez de `gemma3:4b`.

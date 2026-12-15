@@ -268,8 +268,9 @@ frente a 2 de 25 sin ampliar. Recibir el lema correcto no bastó: en A1 la búsq
 pasó \cod{comp_id} y el modelo escribió \cod{by (ext, simp: ...)} (\cod{ext} es una
 regla, no un método) en los 5 intentos. Con más lemas en el contexto, los métodos
 inexistentes subieron del 14\,\% al 31\,\% de los intentos: el modelo usa como método
-el nombre de un lema que leyó. Con una corrida, 2 frente a 0 no es concluyente; lo que
-sí muestra es que \textbf{mejor búsqueda no se traduce en mejores demostraciones con un
+el nombre de un lema que leyó. Sin ampliar, el asistente sacó 2, 2 y 0 en tres corridas
+(sección~2), así que el 0 con el corpus ampliado está dentro de esa variación: no se puede
+decir que la ampliación lo empeore. Lo que sí muestra es que \textbf{mejor búsqueda no se traduce en mejores demostraciones con un
 modelo de 4B}.
 
 \textbf{Una respuesta trampa.} En esta corrida, en C8 el modelo escribió sintaxis de

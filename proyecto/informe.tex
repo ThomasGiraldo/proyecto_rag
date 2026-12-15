@@ -306,10 +306,13 @@ Funciones, línea fija \cod{by auto} & \multicolumn{2}{c}{15} \\
 \textbf{Lectura.}
 \begin{itemize}[leftmargin=*]
     \item \textbf{Sin búsqueda, los dos modelos fallan} (0 y 3 de 58): ninguno sabe Isabelle
-    por sí mismo, y Qwen incluso hace más trampas.
+    por sí mismo. Las 7 trampas de Qwen en C1 son respuestas en prosa («Aquí tienes la
+    demostración\dots») que repiten el \cod{lemma}; en otras se queda repitiendo
+    \cod{proof - show False} hasta el tope de \emph{tokens}.
     \item \textbf{Con búsqueda, Qwen copia la solución.} En R1 la búsqueda trae la solución
-    exacta casi siempre; Qwen la reproduce y llega a 54. R1 mide sobre todo la capacidad
-    de copiar.
+    exacta casi siempre, y \textbf{49 de las 58 respuestas de Qwen en C2 son copia textual
+    de un pasaje recuperado} (Gemma: 4 de sus 23 respuestas no vacías). Así llega a 54:
+    R1 mide sobre todo la capacidad de copiar.
     \item \textbf{En Funciones no hay solución que copiar, y Qwen saca 3 de 25}: apenas más
     que Gemma y muy lejos de \cod{by auto}. Un modelo más grande no basta para demostrar.
     \item \textbf{La corrección tampoco ayudó a Qwen:} su curva de C3 es plana (53 con un

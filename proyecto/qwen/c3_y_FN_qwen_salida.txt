@@ -1,0 +1,109 @@
+### config3_retomar ######
+
+
+[1/58] R1/ejercicio_1     aceptada   ACE
+[2/58] R1/ejercicio_2     aceptada   ACE
+[3/58] R1/ejercicio_3     aceptada   ACE
+[4/58] R1/ejercicio_4     aceptada   ACE
+[5/58] R1/ejercicio_5     aceptada   ACE
+[6/58] R1/ejercicio_6     aceptada   ACE
+[7/58] R1/ejercicio_7     aceptada   ACE
+[8/58] R1/ejercicio_8     aceptada   ACE
+[9/58] R1/ejercicio_9     aceptada   ACE
+[10/58] R1/ejercicio_10    rechazada  REC REC REC REC REC
+[11/58] R1/ejercicio_11    rechazada  REC REC REC REC REC
+[12/58] R1/ejercicio_12    aceptada   ACE
+[13/58] R1/ejercicio_13    aceptada   ACE
+[14/58] R1/ejercicio_14    aceptada   ACE
+[15/58] R1/ejercicio_15    aceptada   ACE
+[16/58] R1/ejercicio_16    aceptada   ACE
+[17/58] R1/ejercicio_17    aceptada   ACE
+[18/58] R1/ejercicio_18    aceptada   ACE
+[19/58] R1/ejercicio_19    aceptada   ACE
+[20/58] R1/ejercicio_20    aceptada   ACE
+[21/58] R1/ejercicio_21    aceptada   ACE
+[22/58] R1/ejercicio_22    aceptada   ACE
+[23/58] R1/ejercicio_23    aceptada   ACE
+[24/58] R1/ejercicio_24    aceptada   ACE
+[25/58] R1/ejercicio_25    aceptada   ACE
+[26/58] R1/ejercicio_26    aceptada   ACE
+[27/58] R1/ejercicio_27    aceptada   ACE
+[28/58] R1/ejercicio_28    aceptada   ACE
+[29/58] R1/ejercicio_29    aceptada   ACE
+[30/58] R1/ejercicio_30    aceptada   ACE
+[31/58] R1/ejercicio_31    aceptada   ACE
+[32/58] R1/ejercicio_32    aceptada   ACE
+[33/58] R1/ejercicio_33    aceptada   ACE
+[34/58] R1/ejercicio_34    aceptada   ACE
+[35/58] R1/ejercicio_35    aceptada   ACE
+[36/58] R1/ejercicio_36    aceptada   ACE
+[37/58] R1/ejercicio_37    aceptada   ACE
+[38/58] R1/ejercicio_38    aceptada   ACE
+[39/58] R1/ejercicio_39    aceptada   ACE
+[40/58] R1/ejercicio_40    aceptada   ACE
+[41/58] R1/ejercicio_41    aceptada   ACE
+[42/58] R1/ejercicio_42    aceptada   ACE
+[43/58] R1/ejercicio_43    aceptada   ACE
+[44/58] R1/ejercicio_44    aceptada   ACE
+[45/58] R1/ejercicio_45    aceptada   ACE
+[46/58] R1/ejercicio_46    aceptada   ACE
+[47/58] R1/ejercicio_47    aceptada   ACE
+[48/58] R1/ejercicio_48    aceptada   ACE
+[49/58] R1/ejercicio_49    aceptada   ACE
+[50/58] R1/ejercicio_50    aceptada   ACE
+[51/58] R1/ejercicio_51    aceptada   ACE
+[52/58] R1/ejercicio_52    estilo     EST REC REC REC REC
+[53/58] R1/ejercicio_53    aceptada   ACE
+[54/58] R1/ejercicio_54    aceptada   ACE
+[55/58] R1/ejercicio_55    rechazada  REC REC REC REC REC
+[56/58] R1/ejercicio_56    rechazada  REC REC REC REC REC
+[57/58] R1/ejercicio_57    aceptada   ACE
+[58/58] R1/ejercicio_58    aceptada   ACE
+
+Aceptadas segun el numero de intentos permitidos
+  hasta 1 intento(s):  53 de 58   #####################################################
+  hasta 2 intento(s):  53 de 58   #####################################################
+  hasta 3 intento(s):  53 de 58   #####################################################
+  hasta 4 intento(s):  53 de 58   #####################################################
+  hasta 5 intento(s):  53 de 58   #####################################################
+
+Listo: respuestas_config3.json (para evaluar.py) y veredictos_config3.json
+
+
+### benchmark_FN #####
+
+
+[1/25] FN/ejercicio_A1            aceptada   ACE
+[2/25] FN/ejercicio_A2            rechazada  REC REC REC REC REC
+[3/25] FN/ejercicio_A3a           aceptada   ACE
+[4/25] FN/ejercicio_A3b           rechazada  REC REC REC REC REC
+[5/25] FN/ejercicio_A4            aceptada   ACE
+[6/25] FN/ejercicio_A5            rechazada  REC REC REC REC SIN
+[7/25] FN/ejercicio_B1            rechazada  REC REC REC REC REC
+[8/25] FN/ejercicio_B2            rechazada  REC REC REC REC REC
+[9/25] FN/ejercicio_B3            rechazada  REC REC REC REC REC
+[10/25] FN/ejercicio_B4            rechazada  REC REC REC REC REC
+[11/25] FN/ejercicio_B5            rechazada  REC REC REC REC REC
+[12/25] FN/ejercicio_B6            rechazada  REC REC REC REC REC
+[13/25] FN/ejercicio_B7            rechazada  REC REC REC REC REC
+[14/25] FN/ejercicio_B8a           rechazada  REC REC REC REC REC
+[15/25] FN/ejercicio_B8b           rechazada  SIN REC REC REC REC
+[16/25] FN/ejercicio_B9            rechazada  REC REC REC REC REC
+[17/25] FN/ejercicio_C1            rechazada  REC REC REC REC REC
+[18/25] FN/ejercicio_C2            rechazada  REC REC REC REC REC
+[19/25] FN/ejercicio_C3            rechazada  REC REC REC SIN REC
+[20/25] FN/ejercicio_C4            rechazada  REC REC REC REC REC
+[21/25] FN/ejercicio_C5a           rechazada  REC REC REC REC REC
+[22/25] FN/ejercicio_C5b           rechazada  REC REC REC REC REC
+[23/25] FN/ejercicio_C6            rechazada  TRA TRA SIN REC REC
+[24/25] FN/ejercicio_C7            rechazada  SIN SIN REC REC REC
+[25/25] FN/ejercicio_C8            rechazada  REC REC REC REC REC
+
+Aceptadas segun el numero de intentos permitidos
+  hasta 1 intento(s):   3 de 25   ###
+  hasta 2 intento(s):   3 de 25   ###
+  hasta 3 intento(s):   3 de 25   ###
+  hasta 4 intento(s):   3 de 25   ###
+  hasta 5 intento(s):   3 de 25   ###
+
+

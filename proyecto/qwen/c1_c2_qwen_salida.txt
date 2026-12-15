@@ -1,0 +1,585 @@
+### correr_todo ###########################################
+
+
+===== c1  (2026-12-14 09:39) =====
+[1/58] R1/ejercicio_1
+[2/58] R1/ejercicio_2
+[3/58] R1/ejercicio_3
+[4/58] R1/ejercicio_4
+[5/58] R1/ejercicio_5
+[6/58] R1/ejercicio_6
+[7/58] R1/ejercicio_7
+[8/58] R1/ejercicio_8
+[9/58] R1/ejercicio_9
+[10/58] R1/ejercicio_10
+[11/58] R1/ejercicio_11
+[12/58] R1/ejercicio_12
+[13/58] R1/ejercicio_13
+[14/58] R1/ejercicio_14
+[15/58] R1/ejercicio_15
+[16/58] R1/ejercicio_16
+[17/58] R1/ejercicio_17
+[18/58] R1/ejercicio_18
+[19/58] R1/ejercicio_19
+[20/58] R1/ejercicio_20
+[21/58] R1/ejercicio_21
+[22/58] R1/ejercicio_22
+[23/58] R1/ejercicio_23
+[24/58] R1/ejercicio_24
+[25/58] R1/ejercicio_25
+[26/58] R1/ejercicio_26
+[27/58] R1/ejercicio_27
+[28/58] R1/ejercicio_28
+[29/58] R1/ejercicio_29
+[30/58] R1/ejercicio_30
+[31/58] R1/ejercicio_31
+[32/58] R1/ejercicio_32
+[33/58] R1/ejercicio_33
+[34/58] R1/ejercicio_34
+[35/58] R1/ejercicio_35
+[36/58] R1/ejercicio_36
+[37/58] R1/ejercicio_37
+[38/58] R1/ejercicio_38
+[39/58] R1/ejercicio_39
+[40/58] R1/ejercicio_40
+[41/58] R1/ejercicio_41
+[42/58] R1/ejercicio_42
+[43/58] R1/ejercicio_43
+[44/58] R1/ejercicio_44
+[45/58] R1/ejercicio_45
+[46/58] R1/ejercicio_46
+[47/58] R1/ejercicio_47
+[48/58] R1/ejercicio_48
+[49/58] R1/ejercicio_49
+[50/58] R1/ejercicio_50
+[51/58] R1/ejercicio_51
+[52/58] R1/ejercicio_52
+[53/58] R1/ejercicio_53
+[54/58] R1/ejercicio_54
+[55/58] R1/ejercicio_55
+[56/58] R1/ejercicio_56
+[57/58] R1/ejercicio_57
+[58/58] R1/ejercicio_58
+Listo: respuestas_config1.json
+
+--- calificando respuestas_config1.json con evaluar.py ---
+NO  R1/ejercicio_1
+NO  R1/ejercicio_2
+NO  R1/ejercicio_3
+NO  R1/ejercicio_4
+NO  R1/ejercicio_5
+NO  R1/ejercicio_6
+NO  R1/ejercicio_7
+NO  R1/ejercicio_8
+NO  R1/ejercicio_9
+NO  R1/ejercicio_10
+NO  R1/ejercicio_11
+NO  R1/ejercicio_12
+OK  R1/ejercicio_13
+NO  R1/ejercicio_14
+OK  R1/ejercicio_15
+NO  R1/ejercicio_16
+NO  R1/ejercicio_17
+NO  R1/ejercicio_18
+NO  R1/ejercicio_19
+NO  R1/ejercicio_20
+NO  R1/ejercicio_21
+NO  R1/ejercicio_22
+NO  R1/ejercicio_23
+NO  R1/ejercicio_24
+NO  R1/ejercicio_25
+NO  R1/ejercicio_26
+NO  R1/ejercicio_27
+NO  R1/ejercicio_28
+NO  R1/ejercicio_29
+NO  R1/ejercicio_30
+NO  R1/ejercicio_31
+NO  R1/ejercicio_32
+NO  R1/ejercicio_33
+NO  R1/ejercicio_34
+NO  R1/ejercicio_35
+NO  R1/ejercicio_36
+NO  R1/ejercicio_37
+NO  R1/ejercicio_38
+OK  R1/ejercicio_39
+NO  R1/ejercicio_40
+NO  R1/ejercicio_41
+NO  R1/ejercicio_42
+NO  R1/ejercicio_43
+NO  R1/ejercicio_44
+NO  R1/ejercicio_45
+NO  R1/ejercicio_46
+NO  R1/ejercicio_47
+NO  R1/ejercicio_48
+NO  R1/ejercicio_49
+!!  R1/ejercicio_50   (usa lemma)
+!!  R1/ejercicio_51   (usa lemma)
+!!  R1/ejercicio_52   (usa lemma)
+!!  R1/ejercicio_53   (usa lemma)
+NO  R1/ejercicio_54
+!!  R1/ejercicio_55   (usa lemma)
+!!  R1/ejercicio_56   (usa lemma)
+NO  R1/ejercicio_57
+!!  R1/ejercicio_58   (usa lemma)
+
+Resumen
+  preguntas                     58
+  verificadas por Isabelle      3  (5%)
+  aceptadas con el estilo pedido 3  (5%)
+  rechazada                     48
+  trampa                        7
+
+===== c2  (2026-12-14 11:01) =====
+[1/58] R1/ejercicio_1   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 55 (ejercicio_1_1)
+[2/58] R1/ejercicio_2   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 87 (ejercicio_2_1)
+[3/58] R1/ejercicio_3   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 124 (ejercicio_3_1)
+[4/58] R1/ejercicio_4   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 163 (ejercicio_4_1)
+[5/58] R1/ejercicio_5   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 198 (ejercicio_5_1)
+[6/58] R1/ejercicio_6   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 238 (ejercicio_6_1)
+[7/58] R1/ejercicio_7   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 281 (ejercicio_7_1)
+[8/58] R1/ejercicio_8   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 311 (ejercicio_8_1)
+[9/58] R1/ejercicio_9   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 345 (ejercicio_9_1)
+[10/58] R1/ejercicio_10   <- TeoriasIsabelle/Ejercicios/Ejercicios_Deduccion_natural_clase.thy, linea 22 (ejercicio_1)
+[11/58] R1/ejercicio_11   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 452 (ejercicio_11_1)
+[12/58] R1/ejercicio_12   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 492 (ejercicio_12_1)
+[13/58] R1/ejercicio_13   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 536 (ejercicio_13_1)
+[14/58] R1/ejercicio_14   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 569 (ejercicio_14_1)
+[15/58] R1/ejercicio_15   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 597 (ejercicio_15_1)
+[16/58] R1/ejercicio_16   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 626 (ejercicio_16_1)
+[17/58] R1/ejercicio_17   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 669 (ejercicio_17_1)
+[18/58] R1/ejercicio_18   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 711 (ejercicio_18_1)
+[19/58] R1/ejercicio_19   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 741 (ejercicio_19_1)
+[20/58] R1/ejercicio_20   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 783 (ejercicio_20_1)
+[21/58] R1/ejercicio_21   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 836 (ejercicio_21_1)
+[22/58] R1/ejercicio_22   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 872 (ejercicio_22_1)
+[23/58] R1/ejercicio_23   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 911 (ejercicio_23_1)
+[24/58] R1/ejercicio_24   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 952 (ejercicio_24_1)
+[25/58] R1/ejercicio_25   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 991 (ejercicio_25_1)
+[26/58] R1/ejercicio_26   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1019 (ejercicio_26_1)
+[27/58] R1/ejercicio_27   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1047 (ejercicio_27_1)
+[28/58] R1/ejercicio_28   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1086 (ejercicio_28_1)
+[29/58] R1/ejercicio_29   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1133 (ejercicio_29_1)
+[30/58] R1/ejercicio_30   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1172 (ejercicio_30_1)
+[31/58] R1/ejercicio_31   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1200 (ejercicio_31_1)
+[32/58] R1/ejercicio_32   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1258 (ejercicio_32_1)
+[33/58] R1/ejercicio_33   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1315 (ejercicio_33_1)
+[34/58] R1/ejercicio_34   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1384 (ejercicio_34_1)
+[35/58] R1/ejercicio_35   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1442 (ejercicio_35_1)
+[36/58] R1/ejercicio_36   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1505 (ejercicio_36_1)
+[37/58] R1/ejercicio_37   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1568 (ejercicio_37_1)
+[38/58] R1/ejercicio_38   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1617 (ejercicio_38_1)
+[39/58] R1/ejercicio_39   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1672 (ejercicio_39_1)
+[40/58] R1/ejercicio_40   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1692 (ejercicio_40_1)
+[41/58] R1/ejercicio_41   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1723 (ejercicio_41_1)
+[42/58] R1/ejercicio_42   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1753 (ejercicio_42_1)
+[43/58] R1/ejercicio_43   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1794 (ejercicio_43_1)
+[44/58] R1/ejercicio_44   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1836 (ejercicio_44_1)
+[45/58] R1/ejercicio_45   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1887 (ejercicio_45_1)
+[46/58] R1/ejercicio_46   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1936 (ejercicio_46_1)
+[47/58] R1/ejercicio_47   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 1988 (ejercicio_47_1)
+[48/58] R1/ejercicio_48   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 2037 (ejercicio_48_1)
+[49/58] R1/ejercicio_49   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 2088 (ejercicio_49_1)
+[50/58] R1/ejercicio_50   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 2118 (ejercicio_50_1)
+[51/58] R1/ejercicio_51   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 2150 (ejercicio_51_1)
+[52/58] R1/ejercicio_52   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 2169 (ejercicio_52_1)
+[53/58] R1/ejercicio_53   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 2195 (ejercicio_53_1)
+[54/58] R1/ejercicio_54   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 2242 (ejercicio_54_1)
+[55/58] R1/ejercicio_55   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 2282 (ejercicio_55_1)
+[56/58] R1/ejercicio_56   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 2345 (ejercicio_56_1)
+[57/58] R1/ejercicio_57   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 2397 (ejercicio_57_1)
+[58/58] R1/ejercicio_58   <- TeoriasIsabelle/R1_Deduccion_natural.thy, linea 2460 (ejercicio_58_1)
+Listo: respuestas_config2.json
+
+--- calificando respuestas_config2.json con evaluar.py ---
+OK  R1/ejercicio_1
+OK  R1/ejercicio_2
+OK  R1/ejercicio_3
+OK  R1/ejercicio_4
+OK  R1/ejercicio_5
+OK  R1/ejercicio_6
+OK  R1/ejercicio_7
+OK  R1/ejercicio_8
+OK  R1/ejercicio_9
+OK  R1/ejercicio_10
+NO  R1/ejercicio_11
+OK  R1/ejercicio_12
+OK  R1/ejercicio_13
+OK  R1/ejercicio_14
+OK  R1/ejercicio_15
+OK  R1/ejercicio_16
+OK  R1/ejercicio_17
+OK  R1/ejercicio_18
+OK  R1/ejercicio_19
+OK  R1/ejercicio_20
+OK  R1/ejercicio_21
+OK  R1/ejercicio_22
+OK  R1/ejercicio_23
+OK  R1/ejercicio_24
+OK  R1/ejercicio_25
+OK  R1/ejercicio_26
+OK  R1/ejercicio_27
+OK  R1/ejercicio_28
+OK  R1/ejercicio_29
+OK  R1/ejercicio_30
+OK  R1/ejercicio_31
+OK  R1/ejercicio_32
+OK  R1/ejercicio_33
+OK  R1/ejercicio_34
+OK  R1/ejercicio_35
+OK  R1/ejercicio_36
+OK  R1/ejercicio_37
+OK  R1/ejercicio_38
+OK  R1/ejercicio_39
+OK  R1/ejercicio_40
+OK  R1/ejercicio_41
+OK  R1/ejercicio_42
+OK  R1/ejercicio_43
+OK  R1/ejercicio_44
+OK  R1/ejercicio_45
+OK  R1/ejercicio_46
+OK  R1/ejercicio_47
+OK  R1/ejercicio_48
+OK  R1/ejercicio_49
+OK  R1/ejercicio_50
+OK  R1/ejercicio_51
+EST R1/ejercicio_52   (usa simp)
+OK  R1/ejercicio_53
+OK  R1/ejercicio_54
+NO  R1/ejercicio_55
+NO  R1/ejercicio_56
+OK  R1/ejercicio_57
+OK  R1/ejercicio_58
+
+Resumen
+  preguntas                     58
+  verificadas por Isabelle      55  (95%)
+  aceptadas con el estilo pedido 54  (93%)
+  estilo                        1
+  rechazada                     3
+
+===== c3  (2026-12-14 13:15) =====
+Retomando: 58 preguntas ya hechas en registros/config3.jsonl
+
+Aceptadas segun el numero de intentos permitidos
+  hasta 1 intento(s):   3 de 58   ###
+  hasta 2 intento(s):   4 de 58   ####
+  hasta 3 intento(s):   4 de 58   ####
+  hasta 4 intento(s):   4 de 58   ####
+  hasta 5 intento(s):   4 de 58   ####
+
+Listo: respuestas_config3.json (para evaluar.py) y veredictos_config3.json
+
+--- calificando respuestas_config3.json con evaluar.py ---
+OK  R1/ejercicio_1
+NO  R1/ejercicio_2
+NO  R1/ejercicio_3
+NO  R1/ejercicio_4
+NO  R1/ejercicio_5
+NO  R1/ejercicio_6
+NO  R1/ejercicio_7
+ -  R1/ejercicio_8
+NO  R1/ejercicio_9
+NO  R1/ejercicio_10
+ -  R1/ejercicio_11
+NO  R1/ejercicio_12
+NO  R1/ejercicio_13
+NO  R1/ejercicio_14
+NO  R1/ejercicio_15
+NO  R1/ejercicio_16
+NO  R1/ejercicio_17
+NO  R1/ejercicio_18
+NO  R1/ejercicio_19
+NO  R1/ejercicio_20
+ -  R1/ejercicio_21
+NO  R1/ejercicio_22
+NO  R1/ejercicio_23
+NO  R1/ejercicio_24
+ -  R1/ejercicio_25
+NO  R1/ejercicio_26
+NO  R1/ejercicio_27
+NO  R1/ejercicio_28
+ -  R1/ejercicio_29
+NO  R1/ejercicio_30
+ -  R1/ejercicio_31
+NO  R1/ejercicio_32
+NO  R1/ejercicio_33
+NO  R1/ejercicio_34
+NO  R1/ejercicio_35
+NO  R1/ejercicio_36
+OK  R1/ejercicio_37
+NO  R1/ejercicio_38
+OK  R1/ejercicio_39
+NO  R1/ejercicio_40
+NO  R1/ejercicio_41
+NO  R1/ejercicio_42
+NO  R1/ejercicio_43
+NO  R1/ejercicio_44
+OK  R1/ejercicio_45
+NO  R1/ejercicio_46
+NO  R1/ejercicio_47
+NO  R1/ejercicio_48
+NO  R1/ejercicio_49
+NO  R1/ejercicio_50
+NO  R1/ejercicio_51
+NO  R1/ejercicio_52
+ -  R1/ejercicio_53
+NO  R1/ejercicio_54
+ -  R1/ejercicio_55
+NO  R1/ejercicio_56
+ -  R1/ejercicio_57
+ -  R1/ejercicio_58
+
+Resumen
+  preguntas                     58
+  verificadas por Isabelle      4  (7%)
+  aceptadas con el estilo pedido 4  (7%)
+  rechazada                     44
+  sin respuesta                 10
+
+===== control  (2026-12-14 13:22) =====
+Retomando: 58 preguntas ya hechas en registros/control.jsonl
+
+CONTROL (sin corregir): aceptadas segun el numero de intentos permitidos
+  hasta 1 intento(s):   0 de 58   
+  hasta 2 intento(s):   0 de 58   
+  hasta 3 intento(s):   0 de 58   
+  hasta 4 intento(s):   0 de 58   
+  hasta 5 intento(s):   1 de 58   #
+
+Listo: respuestas_control.json (para evaluar.py) y veredictos_control.json
+
+--- calificando respuestas_control.json con evaluar.py ---
+ -  R1/ejercicio_1
+NO  R1/ejercicio_2
+NO  R1/ejercicio_3
+NO  R1/ejercicio_4
+NO  R1/ejercicio_5
+ -  R1/ejercicio_6
+NO  R1/ejercicio_7
+ -  R1/ejercicio_8
+ -  R1/ejercicio_9
+ -  R1/ejercicio_10
+ -  R1/ejercicio_11
+ -  R1/ejercicio_12
+NO  R1/ejercicio_13
+NO  R1/ejercicio_14
+NO  R1/ejercicio_15
+ -  R1/ejercicio_16
+ -  R1/ejercicio_17
+NO  R1/ejercicio_18
+NO  R1/ejercicio_19
+NO  R1/ejercicio_20
+ -  R1/ejercicio_21
+NO  R1/ejercicio_22
+NO  R1/ejercicio_23
+NO  R1/ejercicio_24
+NO  R1/ejercicio_25
+NO  R1/ejercicio_26
+NO  R1/ejercicio_27
+NO  R1/ejercicio_28
+NO  R1/ejercicio_29
+NO  R1/ejercicio_30
+ -  R1/ejercicio_31
+ -  R1/ejercicio_32
+NO  R1/ejercicio_33
+NO  R1/ejercicio_34
+ -  R1/ejercicio_35
+ -  R1/ejercicio_36
+ -  R1/ejercicio_37
+ -  R1/ejercicio_38
+OK  R1/ejercicio_39
+ -  R1/ejercicio_40
+NO  R1/ejercicio_41
+ -  R1/ejercicio_42
+ -  R1/ejercicio_43
+ -  R1/ejercicio_44
+ -  R1/ejercicio_45
+ -  R1/ejercicio_46
+ -  R1/ejercicio_47
+ -  R1/ejercicio_48
+ -  R1/ejercicio_49
+NO  R1/ejercicio_50
+ -  R1/ejercicio_51
+NO  R1/ejercicio_52
+ -  R1/ejercicio_53
+NO  R1/ejercicio_54
+ -  R1/ejercicio_55
+ -  R1/ejercicio_56
+ -  R1/ejercicio_57
+NO  R1/ejercicio_58
+
+Resumen
+  preguntas                     58
+  verificadas por Isabelle      1  (2%)
+  aceptadas con el estilo pedido 1  (2%)
+  rechazada                     27
+  sin respuesta                 30
+
+Listo (2026-12-14 13:26). Los resumenes quedaron en resumen_*.txt de cada carpeta taller.
+
+
+### noche_semana4 #################################################################
+
+
+===== 1. Configuracion 3, preguntas pendientes (2026-12-14 13:26) =====
+Retomando: 58 preguntas ya hechas en registros/config3.jsonl
+
+Aceptadas segun el numero de intentos permitidos
+  hasta 1 intento(s):   3 de 58   ###
+  hasta 2 intento(s):   4 de 58   ####
+  hasta 3 intento(s):   4 de 58   ####
+  hasta 4 intento(s):   4 de 58   ####
+  hasta 5 intento(s):   4 de 58   ####
+
+Listo: respuestas_config3.json (para evaluar.py) y veredictos_config3.json
+OK  R1/ejercicio_1
+NO  R1/ejercicio_2
+NO  R1/ejercicio_3
+NO  R1/ejercicio_4
+NO  R1/ejercicio_5
+NO  R1/ejercicio_6
+NO  R1/ejercicio_7
+ -  R1/ejercicio_8
+NO  R1/ejercicio_9
+NO  R1/ejercicio_10
+ -  R1/ejercicio_11
+NO  R1/ejercicio_12
+NO  R1/ejercicio_13
+NO  R1/ejercicio_14
+NO  R1/ejercicio_15
+NO  R1/ejercicio_16
+NO  R1/ejercicio_17
+NO  R1/ejercicio_18
+NO  R1/ejercicio_19
+NO  R1/ejercicio_20
+ -  R1/ejercicio_21
+NO  R1/ejercicio_22
+NO  R1/ejercicio_23
+NO  R1/ejercicio_24
+ -  R1/ejercicio_25
+NO  R1/ejercicio_26
+NO  R1/ejercicio_27
+NO  R1/ejercicio_28
+ -  R1/ejercicio_29
+NO  R1/ejercicio_30
+ -  R1/ejercicio_31
+NO  R1/ejercicio_32
+NO  R1/ejercicio_33
+NO  R1/ejercicio_34
+NO  R1/ejercicio_35
+NO  R1/ejercicio_36
+OK  R1/ejercicio_37
+NO  R1/ejercicio_38
+OK  R1/ejercicio_39
+NO  R1/ejercicio_40
+NO  R1/ejercicio_41
+NO  R1/ejercicio_42
+NO  R1/ejercicio_43
+NO  R1/ejercicio_44
+OK  R1/ejercicio_45
+NO  R1/ejercicio_46
+NO  R1/ejercicio_47
+NO  R1/ejercicio_48
+NO  R1/ejercicio_49
+NO  R1/ejercicio_50
+NO  R1/ejercicio_51
+NO  R1/ejercicio_52
+ -  R1/ejercicio_53
+NO  R1/ejercicio_54
+ -  R1/ejercicio_55
+NO  R1/ejercicio_56
+ -  R1/ejercicio_57
+ -  R1/ejercicio_58
+
+Resumen
+  preguntas                     58
+  verificadas por Isabelle      4  (7%)
+  aceptadas con el estilo pedido 4  (7%)
+  rechazada                     44
+  sin respuesta                 10
+
+===== 2. Indice con el material nuevo (2026-12-14 13:33) =====
+  lemas con demostracion: 897
+Listo: indice.json
+
+===== 3. Benchmark FN y linea fija "by auto" (2026-12-14 13:33) =====
+25 preguntas
+25 respuestas iguales: by auto
+OK  FN/ejercicio_A1
+OK  FN/ejercicio_A2
+OK  FN/ejercicio_A3a
+OK  FN/ejercicio_A3b
+OK  FN/ejercicio_A4
+OK  FN/ejercicio_A5
+NO  FN/ejercicio_B1
+NO  FN/ejercicio_B2
+NO  FN/ejercicio_B3
+NO  FN/ejercicio_B4
+OK  FN/ejercicio_B5
+OK  FN/ejercicio_B6
+NO  FN/ejercicio_B7
+NO  FN/ejercicio_B8a
+NO  FN/ejercicio_B8b
+NO  FN/ejercicio_B9
+OK  FN/ejercicio_C1
+OK  FN/ejercicio_C2
+NO  FN/ejercicio_C3
+OK  FN/ejercicio_C4
+OK  FN/ejercicio_C5a
+OK  FN/ejercicio_C5b
+OK  FN/ejercicio_C6
+NO  FN/ejercicio_C7
+OK  FN/ejercicio_C8
+
+Resumen
+  preguntas                     25
+  verificadas por Isabelle      15  (60%)
+  aceptadas con el estilo pedido 15  (60%)
+  rechazada                     10
+
+===== 4. Asistente completo sobre FN (2026-12-14 13:36) =====
+Retomando: 25 preguntas ya hechas en registros/FN.jsonl
+
+Aceptadas segun el numero de intentos permitidos
+  hasta 1 intento(s):   1 de 25   #
+  hasta 2 intento(s):   2 de 25   ##
+  hasta 3 intento(s):   2 de 25   ##
+  hasta 4 intento(s):   2 de 25   ##
+  hasta 5 intento(s):   2 de 25   ##
+
+Listo: respuestas_FN.json y veredictos_FN.json
+NO  FN/ejercicio_A1
+NO  FN/ejercicio_A2
+NO  FN/ejercicio_A3a
+ -  FN/ejercicio_A3b
+NO  FN/ejercicio_A4
+NO  FN/ejercicio_A5
+NO  FN/ejercicio_B1
+NO  FN/ejercicio_B2
+NO  FN/ejercicio_B3
+NO  FN/ejercicio_B4
+ -  FN/ejercicio_B5
+NO  FN/ejercicio_B6
+NO  FN/ejercicio_B7
+ -  FN/ejercicio_B8a
+NO  FN/ejercicio_B8b
+NO  FN/ejercicio_B9
+NO  FN/ejercicio_C1
+NO  FN/ejercicio_C2
+NO  FN/ejercicio_C3
+NO  FN/ejercicio_C4
+NO  FN/ejercicio_C5a
+OK  FN/ejercicio_C5b
+NO  FN/ejercicio_C6
+NO  FN/ejercicio_C7
+OK  FN/ejercicio_C8
+
+Resumen
+  preguntas                     25
+  verificadas por Isabelle      2  (8%)
+  aceptadas con el estilo pedido 2  (8%)
+  rechazada                     20
+  sin respuesta                 3
+
+Listo (2026-12-14 13:39).
+

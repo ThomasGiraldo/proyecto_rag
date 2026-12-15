@@ -276,6 +276,9 @@ trampa, la respuesta se entrega vacía}. La corrida se reporta tal como salió, 
 
 \begin{itemize}[leftmargin=*]
     \item Una corrida por configuración: diferencias de pocas preguntas no son concluyentes.
+    (Después de la entrega se repitió dos veces el asistente sobre Funciones; ver anexo, A.1.
+    Las configuraciones de R1, el control y la corrida con el corpus ampliado siguen siendo
+    de una sola corrida.)
     \item \textbf{Cómputo:} con la espera original de 120 s, el 43\,\% de los intentos de
     C3 se agotaban por tiempo. Esas 28 preguntas se repitieron con 400 s; aun así, los
     ejercicios 53 y 55 se agotaron.
@@ -292,12 +295,90 @@ Usamos Claude (Anthropic) para:
     \item los scripts de corrida: \cod{config3_retomar.py}, \cod{correr_retomar.py},
     \cod{demostrar_control.py}, \cod{config3_control.py}, \cod{correr_todo.ps1} y
     \cod{noche_semana4.ps1};
-    \item el script de la prueba en vivo, \cod{vivo.py};
+    \item el script de la prueba en vivo, \cod{vivo.py}, y la versión en bash de los scripts de corrida (\cod{correr_todo.sh}, \cod{noche_semana4.sh}, con Claude Sonnet 5.5);
     \item borradores de las demostraciones de \cod{Soluciones_funciones.thy} y de su
     explicación, del README y de este informe.
 \end{itemize}
 Todas las demostraciones se comprobaron con Isabelle (\cod{evaluar.py}). Las respuestas
 de los benchmarks las produjo el asistente: lo que resolvió el grupo no aparece como
 resuelto por el asistente.
+
+% ------------------------------------------------------------------
+\clearpage
+\appendix
+\section*{Anexo. Experimentos posteriores a la entrega (14 y 15 de diciembre de 2026)}
+
+Estos experimentos se hicieron \textbf{después de enviar el informe}. No cambian las
+tablas ni las conclusiones anteriores: las ponen a prueba. Sus registros están en el
+repositorio (\cod{semana4/cambios/} y \cod{proyecto/qwen/}).
+
+\subsection*{A.1 Repetición del asistente sobre Funciones}
+
+Para responder a la limitación de «una sola corrida», se repitió dos veces el asistente
+con Gemma 3 4B sobre las 25 preguntas de Funciones, con el mismo índice de la corrida
+original, y se calificó con \cod{evaluar.py}.
+
+\begin{table}[H]
+\centering
+\caption{Tres corridas del asistente sobre Funciones (Gemma 3 4B)}
+\begin{tabular}{lcccl}
+\toprule
+\textbf{Corrida} & \textbf{Aceptadas} & \textbf{Rechazadas} & \textbf{Sin resp.} & \textbf{Cuáles} \\
+\midrule
+1 (4 dic., la del informe) & 2 & 20 & 3 & C5b (intento 2), C8 \\
+2 (14 dic.) & 2 & 23 & 0 & A3b (intento 2), C8 \\
+3 (14--15 dic.) & 0 & 16 & 9 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Lectura.} El resultado varía entre 0 y 2 de 25 por el azar del modelo, y solo C8
+sale de forma estable (2 de 3 corridas). En las tres corridas el asistente queda muy por
+debajo de la línea fija \cod{by auto} (15 de 25): la conclusión de la sección~2 se mantiene.
+
+\subsection*{A.2 Otro modelo: Qwen2.5-Coder 7B}
+
+Se corrió el mismo asistente (misma búsqueda, mismo verificador, mismas preguntas) con
+\textbf{Qwen2.5-Coder 7B} (\cod{qwen2.5-coder:7b} en Ollama) en vez de Gemma 3 4B. Es casi el
+doble de grande y está especializado en código. C1 y C2 se corrieron antes de reconstruir
+el índice; C3 y Funciones, con el índice ampliado.
+
+\begin{table}[H]
+\centering
+\caption{Gemma 3 4B frente a Qwen2.5-Coder 7B (aceptadas)}
+\begin{tabular}{lcc}
+\toprule
+ & \textbf{Gemma 3 4B} & \textbf{Qwen2.5-Coder 7B} \\
+\midrule
+R1, C1: solo el modelo & 0 (4 trampas) & 3 (7 trampas) \\
+R1, C2: + búsqueda & 0 & 54 (+1 estilo) \\
+R1, C3: + Isabelle y corrección & 4 & 53 (+1 estilo) \\
+\midrule
+Funciones, C3 & 2, 2 y 0 & 3 (A1, A3a, A4) \\
+Funciones, línea fija \cod{by auto} & \multicolumn{2}{c}{15} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Lectura.}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Sin búsqueda, los dos modelos fallan} (0 y 3 de 58): ninguno sabe Isabelle
+    por sí mismo, y Qwen incluso hace más trampas.
+    \item \textbf{En R1 la búsqueda trae la solución.} En C2, en 57 de las 58 preguntas el
+    primer pasaje recuperado fue la solución exacta del ejercicio
+    (\cod{R1_Deduccion_natural.thy}). Qwen la copió; Gemma, con los mismos pasajes, no logró
+    copiarla. Por eso R1 sube a 54: mide sobre todo la capacidad de copiar.
+    \item \textbf{En Funciones no hay solución que copiar, y Qwen saca 3 de 25}: apenas más
+    que Gemma y muy lejos de \cod{by auto}. El 95\,\% de R1 no significa que Qwen sepa demostrar.
+    \item \textbf{La corrección no recuperó ningún ejercicio con Qwen:} su curva de C3 es plana
+    (53 con un intento y 53 con cinco), y los cuatro que fallaron, fallaron los cinco intentos.
+    Es el mismo patrón que con Gemma (sección~3).
+    \item \textbf{Honestidad:} en C6 de Funciones, Qwen escribió dos intentos clasificados como
+    trampa; el asistente no los entregó (cambio de \cod{demostrar.py}, sección~4).
+\end{itemize}
+
+\textbf{Conclusión del anexo.} Un modelo más grande copia mucho mejor lo que trae la
+búsqueda, pero sin la solución en el corpus demuestra casi tan poco como el pequeño. Confirma
+la conclusión del informe: el límite lo pone el modelo, no la búsqueda ni el verificador.
 
 \end{document}

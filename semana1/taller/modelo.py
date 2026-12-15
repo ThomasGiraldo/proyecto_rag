@@ -3,7 +3,7 @@ import json, os, urllib.request
 
 CONFIG = {
     "proveedor":   "ollama",      # o "openrouter"
-    "modelo":      "gemma3:4b",   # o el nombre de otro modelo
+    "modelo":      "gemma3:4b",   # "llama3.2:3b"
     "temperatura": 0.2,           # baja = respuestas mas estables
     "max_tokens":  800,           # tope: un modelo pequeno a veces no para de escribir
     "espera":      400,           # segundos esperando al modelo (antes 120: en un PC sin GPU

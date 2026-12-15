@@ -1,0 +1,175 @@
+[
+ {
+  "id": "FN/ejercicio_A1",
+  "estilo_pedido": "libre",
+  "segundos": 39.1,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"comp_apply\" (línea 40)\nAt command \"apply\" (línea 40)"
+ },
+ {
+  "id": "FN/ejercicio_A2",
+  "estilo_pedido": "libre",
+  "segundos": 39.3,
+  "resultado": "rechazada",
+  "detalle": "Illegal application of proof command in \"prove\" mode\nAt command \"show\" (línea 47)"
+ },
+ {
+  "id": "FN/ejercicio_A3a",
+  "estilo_pedido": "libre",
+  "segundos": 25.4,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 59): command expected,\nbut symbolic identifier -> (línea 59) was found\nAt command \"<malformed>\" (línea 58)"
+ },
+ {
+  "id": "FN/ejercicio_A3b",
+  "estilo_pedido": "libre",
+  "segundos": 25.3,
+  "resultado": "aceptada"
+ },
+ {
+  "id": "FN/ejercicio_A4",
+  "estilo_pedido": "libre",
+  "segundos": 25.6,
+  "resultado": "rechazada",
+  "detalle": "Type unification failed\nType error in application: incompatible operand type\nOperator:  (=) (f(x := f x)) :: ('a ? 'b) ? bool\nOperand:   f x :: 'b\nAt command \"have\" (línea 66)"
+ },
+ {
+  "id": "FN/ejercicio_A5",
+  "estilo_pedido": "libre",
+  "segundos": 25.7,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 75): command expected,\nbut identifier intro (línea 75) was found\nAt command \"<malformed>\" (línea 74)"
+ },
+ {
+  "id": "FN/ejercicio_B1",
+  "estilo_pedido": "libre",
+  "segundos": 25.7,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 98): command expected,\nbut symbolic identifier -- (línea 98) was found\nAt command \"<malformed>\" (línea 97)"
+ },
+ {
+  "id": "FN/ejercicio_B2",
+  "estilo_pedido": "libre",
+  "segundos": 25.7,
+  "resultado": "rechazada",
+  "detalle": "Undefined fact: \"unfold\" (línea 104)\nAt command \"using\" (línea 103)"
+ },
+ {
+  "id": "FN/ejercicio_B3",
+  "estilo_pedido": "libre",
+  "segundos": 25.8,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"injI\" (línea 111)\nAt command \"apply\" (línea 111)"
+ },
+ {
+  "id": "FN/ejercicio_B4",
+  "estilo_pedido": "libre",
+  "segundos": 26.2,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 117): command expected,\nbut identifier f (línea 117) was found\nAt command \"<malformed>\" (línea 116)"
+ },
+ {
+  "id": "FN/ejercicio_B5",
+  "estilo_pedido": "libre",
+  "segundos": 29.1,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 128): proposition expected,\nbut keyword ( (línea 128) was found\nAt command \"<malformed>\" (línea 128)"
+ },
+ {
+  "id": "FN/ejercicio_B6",
+  "estilo_pedido": "libre",
+  "segundos": 29.3,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 136): command expected,\nbut identifier f (línea 136) was found\nAt command \"<malformed>\" (línea 135)"
+ },
+ {
+  "id": "FN/ejercicio_B7",
+  "estilo_pedido": "libre",
+  "segundos": 29.2,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 149): command expected,\nbut identifier surj_f (línea 149) was found\nAt command \"<malformed>\" (línea 148)"
+ },
+ {
+  "id": "FN/ejercicio_B8a",
+  "estilo_pedido": "libre",
+  "segundos": 29.0,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 157): command expected,\nbut natural number 2 (línea 157) was found\nAt command \"<malformed>\" (línea 157)\nOuter syntax error (línea 156): command expected,\nbut identifier n (línea 156) was found\nAt command \"<malformed>\" (línea 155)"
+ },
+ {
+  "id": "FN/ejercicio_B8b",
+  "estilo_pedido": "libre",
+  "segundos": 27.2,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"not_surj_def\" (línea 158)\nAt command \"apply\" (línea 158)"
+ },
+ {
+  "id": "FN/ejercicio_B9",
+  "estilo_pedido": "libre",
+  "segundos": 27.3,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"inj_if_inj\" (línea 165)\nAt command \"apply\" (línea 165)"
+ },
+ {
+  "id": "FN/ejercicio_C1",
+  "estilo_pedido": "libre",
+  "segundos": 27.3,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"intros\" (línea 187)\nAt command \"proof\" (línea 186)"
+ },
+ {
+  "id": "FN/ejercicio_C2",
+  "estilo_pedido": "libre",
+  "segundos": 27.3,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 193): command expected,\nbut identifier intros (línea 193) was found\nAt command \"<malformed>\" (línea 192)"
+ },
+ {
+  "id": "FN/ejercicio_C3",
+  "estilo_pedido": "libre",
+  "segundos": 28.0,
+  "resultado": "rechazada",
+  "detalle": "Bad context for command \"have\" (línea 212)\nAt command \"have\" (línea 212)\nOuter syntax error (línea 209): keyword \"=\" expected,\nbut keyword : (línea 209) was found\nAt command \"<malformed>\" (línea 209)"
+ },
+ {
+  "id": "FN/ejercicio_C4",
+  "estilo_pedido": "libre",
+  "segundos": 29.4,
+  "resultado": "rechazada",
+  "detalle": "Malformed command syntax\nAt command \"<malformed>\" (línea 214)"
+ },
+ {
+  "id": "FN/ejercicio_C5a",
+  "estilo_pedido": "libre",
+  "segundos": 29.6,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 224): command expected,\nbut identifier intros (línea 224) was found\nAt command \"<malformed>\" (línea 223)"
+ },
+ {
+  "id": "FN/ejercicio_C5b",
+  "estilo_pedido": "libre",
+  "segundos": 28.6,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 226): command expected,\nbut identifier intros (línea 226) was found\nAt command \"<malformed>\" (línea 225)"
+ },
+ {
+  "id": "FN/ejercicio_C6",
+  "estilo_pedido": "libre",
+  "segundos": 33.7,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 236): command expected,\nbut keyword ( (línea 236) was found\nAt command \"<malformed>\" (línea 236)\nOuter syntax error (línea 232): command expected,\nbut back-quoted string ` (g ` (línea 232) was found\nAt command \"<malformed>\" (línea 232)"
+ },
+ {
+  "id": "FN/ejercicio_C7",
+  "estilo_pedido": "libre",
+  "segundos": 33.7,
+  "resultado": "rechazada",
+  "detalle": "Unbound schematic variable: ?case\nAt command \"show\" (línea 244)"
+ },
+ {
+  "id": "FN/ejercicio_C8",
+  "estilo_pedido": "libre",
+  "segundos": 19.8,
+  "resultado": "aceptada"
+ }
+]

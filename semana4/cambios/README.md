@@ -11,6 +11,7 @@
 | `*_FN_ampliado.*` | el asistente con el corpus ampliado: 0 de 25 |
 | `medir_corpus_FN.py`, `medicion_corpus_FN.txt` | qué cambia en los pasajes recuperados al ampliar el corpus (21 de 25 preguntas) |
 | `registros/FN.jsonl`, `registros/FN_ampliado.jsonl` | registro de cada intento (R5) |
+| `*_FN_r2.*`, `*_FN_r3.*` | repeticiones del asistente sobre FN (14–15 dic., después de la entrega; anexo A.1): 2 y 0 de 25 |
 
 Las soluciones de los 25 ejercicios están en `proyecto/funciones/Soluciones_funciones.thy`,
 y la ampliación del corpus en `ConjuntoDatos/Ampliacion_funciones/`.

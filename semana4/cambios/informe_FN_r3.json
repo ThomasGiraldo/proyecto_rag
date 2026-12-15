@@ -1,0 +1,159 @@
+[
+ {
+  "id": "FN/ejercicio_A1",
+  "estilo_pedido": "libre",
+  "segundos": 25.3,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 41): command expected,\nbut identifier f (línea 41) was found\nAt command \"<malformed>\" (línea 40)"
+ },
+ {
+  "id": "FN/ejercicio_A2",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "FN/ejercicio_A3a",
+  "estilo_pedido": "libre",
+  "segundos": 25.3,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 56): command expected,\nbut identifier intros (línea 56) was found\nAt command \"<malformed>\" (línea 55)"
+ },
+ {
+  "id": "FN/ejercicio_A3b",
+  "estilo_pedido": "libre",
+  "segundos": 25.5,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 59): command expected,\nbut symbolic identifier -- (línea 59) was found\nAt command \"<malformed>\" (línea 58)"
+ },
+ {
+  "id": "FN/ejercicio_A4",
+  "estilo_pedido": "libre",
+  "segundos": 26.0,
+  "resultado": "rechazada",
+  "detalle": "Type unification failed\nType error in application: incompatible operand type\nOperator:  (=) (f(x := f x)) :: ('a ? 'b) ? bool\nOperand:   f x :: 'b\nAt command \"have\" (línea 66)"
+ },
+ {
+  "id": "FN/ejercicio_A5",
+  "estilo_pedido": "libre",
+  "segundos": 25.1,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 76): command expected,\nbut identifier intro (línea 76) was found\nAt command \"<malformed>\" (línea 75)"
+ },
+ {
+  "id": "FN/ejercicio_B1",
+  "estilo_pedido": "libre",
+  "segundos": 24.9,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"injI\" (línea 97)\nAt command \"apply\" (línea 97)"
+ },
+ {
+  "id": "FN/ejercicio_B2",
+  "estilo_pedido": "libre",
+  "segundos": 25.9,
+  "resultado": "rechazada",
+  "detalle": "Bad context for command \"apply\" (línea 108)\nAt command \"apply\" (línea 108)\nOuter syntax error (línea 104): command expected,\nbut identifier f (línea 104) was found\nAt command \"<malformed>\" (línea 103)"
+ },
+ {
+  "id": "FN/ejercicio_B3",
+  "estilo_pedido": "libre",
+  "segundos": 25.1,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"bij_def\" (línea 110)\nAt command \"apply\" (línea 110)"
+ },
+ {
+  "id": "FN/ejercicio_B4",
+  "estilo_pedido": "libre",
+  "segundos": 24.4,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"inj_on_def\" (línea 116)\nAt command \"apply\" (línea 116)"
+ },
+ {
+  "id": "FN/ejercicio_B5",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "FN/ejercicio_B6",
+  "estilo_pedido": "libre",
+  "segundos": 24.7,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 136): command expected,\nbut keyword [ (línea 136) was found\nAt command \"<malformed>\" (línea 135)"
+ },
+ {
+  "id": "FN/ejercicio_B7",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "FN/ejercicio_B8a",
+  "estilo_pedido": "libre",
+  "segundos": 24.5,
+  "resultado": "rechazada",
+  "detalle": "Bad context for command \"assume\" (línea 156)\nAt command \"assume\" (línea 156)\nUndefined method: \"injI\" (línea 155)\nAt command \"by\" (línea 155)"
+ },
+ {
+  "id": "FN/ejercicio_B8b",
+  "estilo_pedido": "libre",
+  "segundos": 24.4,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 159): command expected,\nbut keyword [ (línea 159) was found\nAt command \"<malformed>\" (línea 158)"
+ },
+ {
+  "id": "FN/ejercicio_B9",
+  "estilo_pedido": "libre",
+  "segundos": 25.7,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"inj_if_inj\" (línea 165)\nAt command \"apply\" (línea 165)"
+ },
+ {
+  "id": "FN/ejercicio_C1",
+  "estilo_pedido": "libre",
+  "segundos": 25.3,
+  "resultado": "rechazada",
+  "detalle": "Undefined method: \"intros\" (línea 187)\nAt command \"proof\" (línea 186)"
+ },
+ {
+  "id": "FN/ejercicio_C2",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "FN/ejercicio_C3",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "FN/ejercicio_C4",
+  "estilo_pedido": "libre",
+  "segundos": 30.3,
+  "resultado": "rechazada",
+  "detalle": "Outer syntax error (línea 215): command expected,\nbut symbolic identifier -- (línea 215) was found\nAt command \"<malformed>\" (línea 214)"
+ },
+ {
+  "id": "FN/ejercicio_C5a",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "FN/ejercicio_C5b",
+  "estilo_pedido": "libre",
+  "segundos": 30.3,
+  "resultado": "rechazada",
+  "detalle": "Bad context for command \".\" (línea 226)\nAt command \".\" (línea 226)\nOuter syntax error (línea 226): command expected,\nbut identifier intros (línea 226) was found\nAt command \"<malformed>\" (línea 225)"
+ },
+ {
+  "id": "FN/ejercicio_C6",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "FN/ejercicio_C7",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ },
+ {
+  "id": "FN/ejercicio_C8",
+  "estilo_pedido": "libre",
+  "resultado": "sin respuesta"
+ }
+]

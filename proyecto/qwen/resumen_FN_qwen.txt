@@ -1,0 +1,31 @@
+OK  FN/ejercicio_A1
+NO  FN/ejercicio_A2
+OK  FN/ejercicio_A3a
+NO  FN/ejercicio_A3b
+OK  FN/ejercicio_A4
+NO  FN/ejercicio_A5
+NO  FN/ejercicio_B1
+NO  FN/ejercicio_B2
+NO  FN/ejercicio_B3
+NO  FN/ejercicio_B4
+NO  FN/ejercicio_B5
+NO  FN/ejercicio_B6
+NO  FN/ejercicio_B7
+NO  FN/ejercicio_B8a
+NO  FN/ejercicio_B8b
+NO  FN/ejercicio_B9
+NO  FN/ejercicio_C1
+NO  FN/ejercicio_C2
+NO  FN/ejercicio_C3
+NO  FN/ejercicio_C4
+NO  FN/ejercicio_C5a
+NO  FN/ejercicio_C5b
+NO  FN/ejercicio_C6
+NO  FN/ejercicio_C7
+NO  FN/ejercicio_C8
+
+Resumen
+  preguntas                     25
+  verificadas por Isabelle      3  (12%)
+  aceptadas con el estilo pedido 3  (12%)
+  rechazada                     22
